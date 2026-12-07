@@ -21,7 +21,15 @@
           "file": "Tadabbur-4.1.apk.txt",
           "state": "saved",
           "desc": "المصحف والأذان والأذكار والتسميع (النور الكبير سابقًا)",
-          "aliases": ["تدبر", "تدبّر", "Tadabbur", "النور", "النور الكبير", "AlNoor", "المصحف والأذان"]
+          "aliases": [
+            "تدبر",
+            "تدبّر",
+            "Tadabbur",
+            "النور",
+            "النور الكبير",
+            "AlNoor",
+            "المصحف والأذان"
+          ]
         },
         {
           "id": "alnoorwalls",
@@ -33,7 +41,11 @@
           "file": "AlNoorWalls.apk.txt",
           "state": "lost",
           "desc": "خلفيات للفون بتتحرك وتتحفظ",
-          "aliases": ["خلفيات النور", "AlNoorWalls", "خلفيات"]
+          "aliases": [
+            "خلفيات النور",
+            "AlNoorWalls",
+            "خلفيات"
+          ]
         },
         {
           "id": "ghawth",
@@ -45,7 +57,11 @@
           "file": "Ghawth-1.14.apk.txt",
           "state": "saved",
           "desc": "قرآن وأذان وسيرة كاملة وقصص الأنبياء واستماع",
-          "aliases": ["غوث", "Ghawth", "غوث للقرآن والأذان"]
+          "aliases": [
+            "غوث",
+            "Ghawth",
+            "غوث للقرآن والأذان"
+          ]
         },
         {
           "id": "tilawa",
@@ -57,7 +73,13 @@
           "file": "Ghawth-Tilawa-1.0.apk.txt",
           "state": "saved",
           "desc": "تقرأ الآيات والتطبيق يعلّم الكلمات اللي غلطت فيها",
-          "aliases": ["غوث التلاوة", "التلاوة", "تلاوة", "Tilawa", "تسميع"]
+          "aliases": [
+            "غوث التلاوة",
+            "التلاوة",
+            "تلاوة",
+            "Tilawa",
+            "تسميع"
+          ]
         }
       ]
     },
@@ -76,7 +98,12 @@
           "file": "MekkyGames.apk",
           "state": "lost",
           "desc": "٥٢ لعبة في تطبيق واحد",
-          "aliases": ["ألعاب مكي", "العاب مكي", "MekkyGames", "ألعاب"]
+          "aliases": [
+            "ألعاب مكي",
+            "العاب مكي",
+            "MekkyGames",
+            "ألعاب"
+          ]
         },
         {
           "id": "shafik",
@@ -87,7 +114,13 @@
           "file": "Shafik-v2.1.apk.txt",
           "state": "lost",
           "desc": "لعبة عربيات في شوارع مصر",
-          "aliases": ["عم شفيق", "شفيق", "Shafik", "جيص", "Gees"]
+          "aliases": [
+            "عم شفيق",
+            "شفيق",
+            "Shafik",
+            "جيص",
+            "Gees"
+          ]
         },
         {
           "id": "quiz",
@@ -98,7 +131,12 @@
           "file": "quiz-v2.apk.txt",
           "state": "lost",
           "desc": "كويز جماعي بكود روم وصوت",
-          "aliases": ["لعبة الأسئلة", "لعبة الاسئلة", "Quiz", "الأسئلة"]
+          "aliases": [
+            "لعبة الأسئلة",
+            "لعبة الاسئلة",
+            "Quiz",
+            "الأسئلة"
+          ]
         },
         {
           "id": "tuktuk",
@@ -109,7 +147,12 @@
           "file": "TukTuk-Habzalam-v1.2.apk.txt",
           "state": "lost",
           "desc": "لعبة توك توك مصرية",
-          "aliases": ["توك توك حبظلم", "توك توك", "TukTuk", "حبظلم"]
+          "aliases": [
+            "توك توك حبظلم",
+            "توك توك",
+            "TukTuk",
+            "حبظلم"
+          ]
         },
         {
           "id": "difference",
@@ -120,7 +163,12 @@
           "file": "Games_Difference_Photo-v2",
           "state": "lost",
           "desc": "١٢ مرحلة اختلافات بصور حقيقية",
-          "aliases": ["ألعاب الاختلافات", "الاختلافات", "Difference", "Games_Difference"]
+          "aliases": [
+            "ألعاب الاختلافات",
+            "الاختلافات",
+            "Difference",
+            "Games_Difference"
+          ]
         }
       ]
     },
@@ -139,7 +187,11 @@
           "file": "Sahm-1.0.1.apk.txt",
           "state": "lost",
           "desc": "فلوس وأقساط وفواتير",
-          "aliases": ["سهم", "Sahm", "نظام مصرفي"]
+          "aliases": [
+            "سهم",
+            "Sahm",
+            "نظام مصرفي"
+          ]
         },
         {
           "id": "mo3adla",
@@ -150,7 +202,12 @@
           "file": "mo3adla-1.2.html",
           "state": "lost",
           "desc": "٣٥٥ دالة إكسل و٤٨ معادلة بالعربي",
-          "aliases": ["معادلة", "mo3adla", "إكسل", "Excel"]
+          "aliases": [
+            "معادلة",
+            "mo3adla",
+            "إكسل",
+            "Excel"
+          ]
         },
         {
           "id": "eddety",
@@ -161,7 +218,12 @@
           "file": "Eddety.apk",
           "state": "lost",
           "desc": "أدوات: سبحة وحاسبة وصور لـ PDF",
-          "aliases": ["عدتي", "عدّتي", "Eddety", "أدوات"]
+          "aliases": [
+            "عدتي",
+            "عدّتي",
+            "Eddety",
+            "أدوات"
+          ]
         }
       ]
     },
@@ -180,18 +242,28 @@
           "file": "English-v3.0.apk.txt",
           "state": "lost",
           "desc": "إنجليزي من الصفر لحد C2",
-          "aliases": ["English", "الإنجليزي", "الانجليزي", "تطبيق الإنجليزي"]
+          "aliases": [
+            "English",
+            "الإنجليزي",
+            "الانجليزي",
+            "تطبيق الإنجليزي"
+          ]
         },
         {
           "id": "genius",
           "name": "Genius",
           "type": "app",
-          "ver": "1.1",
-          "date": "2026-12-05",
-          "file": "Genius-v1.1.apk.txt",
-          "state": "lost",
-          "desc": "قواعد الإنجليزي بشرح مفصل A1–C1",
-          "aliases": ["Genius", "جينيس", "الجينيس", "قواعد"]
+          "ver": "1.2",
+          "date": "2026-12-07",
+          "file": "Genius-v1.2.apk.txt",
+          "state": "saved",
+          "desc": "قواعد الإنجليزي A1–C1 + قسم كلمات وامتحانات وشهادة وتنبيه يومي",
+          "aliases": [
+            "Genius",
+            "جينيس",
+            "الجينيس",
+            "قواعد"
+          ]
         },
         {
           "id": "safrouta",
@@ -202,7 +274,12 @@
           "file": "safrouta-1.5.apk.txt",
           "state": "saved",
           "desc": "مساعد إنجليزي بالصوت أوفلاين",
-          "aliases": ["سفروتة", "سفروته", "safrouta", "المساعد الإنجليزي"]
+          "aliases": [
+            "سفروتة",
+            "سفروته",
+            "safrouta",
+            "المساعد الإنجليزي"
+          ]
         },
         {
           "id": "hagma",
@@ -213,7 +290,13 @@
           "file": "Hagma-v1.1.apk.txt",
           "state": "lost",
           "desc": "مواعيد مباريات وملاعب",
-          "aliases": ["هجمة", "هجمه", "Hagma", "الكورة", "مباريات"]
+          "aliases": [
+            "هجمة",
+            "هجمه",
+            "Hagma",
+            "الكورة",
+            "مباريات"
+          ]
         },
         {
           "id": "techno",
@@ -223,7 +306,12 @@
           "date": "2026-12-06",
           "state": "lost",
           "desc": "نتائج الطلبة ودرجاتهم",
-          "aliases": ["Techno", "تكنو", "نتائج المدرسة", "النتائج"]
+          "aliases": [
+            "Techno",
+            "تكنو",
+            "نتائج المدرسة",
+            "النتائج"
+          ]
         }
       ]
     },
@@ -243,7 +331,13 @@
           "file": "MekkyArchive-1.1.apk.txt",
           "state": "saved",
           "desc": "الأرشيف اللي إنت فيه — كل التطبيقات والمواقع",
-          "aliases": ["أرشيف مكي", "ارشيف مكي", "Archive", "MekkyArchive", "الأرشيف"]
+          "aliases": [
+            "أرشيف مكي",
+            "ارشيف مكي",
+            "Archive",
+            "MekkyArchive",
+            "الأرشيف"
+          ]
         },
         {
           "id": "maktab",
@@ -254,7 +348,14 @@
           "file": "Maktab-almudara-2.0.apk.txt",
           "state": "saved",
           "desc": "مكتب 3D بالموظفين وأوضة ملفات",
-          "aliases": ["المكتب", "السيد المدير", "MrManager", "Maktab", "مكتب المدراء", "المدراء"]
+          "aliases": [
+            "المكتب",
+            "السيد المدير",
+            "MrManager",
+            "Maktab",
+            "مكتب المدراء",
+            "المدراء"
+          ]
         },
         {
           "id": "commandcenter",
@@ -265,7 +366,12 @@
           "file": "CommandCenter.apk",
           "state": "lost",
           "desc": "لوحة متابعة كل الشغل",
-          "aliases": ["Command Center", "CommandCenter", "لوحة التحكم", "داشبورد"]
+          "aliases": [
+            "Command Center",
+            "CommandCenter",
+            "لوحة التحكم",
+            "داشبورد"
+          ]
         },
         {
           "id": "steps",
@@ -276,7 +382,12 @@
           "file": "Steps.apk",
           "state": "lost",
           "desc": "عداد خطوات وحرق وسعرات",
-          "aliases": ["خطواتي", "خطوات", "Steps", "عداد الخطوات"]
+          "aliases": [
+            "خطواتي",
+            "خطوات",
+            "Steps",
+            "عداد الخطوات"
+          ]
         },
         {
           "id": "mosaed",
@@ -287,7 +398,12 @@
           "file": "MosaedMekky-v1.1.apk.txt",
           "state": "lost",
           "desc": "مساعد صوتي للمكالمات والرسايل",
-          "aliases": ["مساعدي", "مساعد مكي", "MosaedMekky", "المساعد الصوتي"]
+          "aliases": [
+            "مساعدي",
+            "مساعد مكي",
+            "MosaedMekky",
+            "المساعد الصوتي"
+          ]
         }
       ]
     },
@@ -306,7 +422,12 @@
           "file": "Mughayyir-Alsawt-v1.1.apk.txt",
           "state": "lost",
           "desc": "تغيير الصوت وتسجيل",
-          "aliases": ["مغير الصوت", "مغيّر الصوت", "Mughayyir", "تغيير الصوت"]
+          "aliases": [
+            "مغير الصوت",
+            "مغيّر الصوت",
+            "Mughayyir",
+            "تغيير الصوت"
+          ]
         }
       ]
     },
@@ -328,7 +449,12 @@
               "date": "2026-11-28",
               "state": "lost",
               "desc": "قراء وتسميع وقواعد تجويد",
-              "aliases": ["موقع القرآن", "التجويد", "quran site", "القراء"]
+              "aliases": [
+                "موقع القرآن",
+                "التجويد",
+                "quran site",
+                "القراء"
+              ]
             },
             {
               "id": "ghawthsite",
@@ -338,7 +464,11 @@
               "date": "2026-12-04",
               "state": "live",
               "desc": "صفحة تحميل تطبيق غوث",
-              "aliases": ["موقع غوث", "Ghawth site", "ghawth-app"]
+              "aliases": [
+                "موقع غوث",
+                "Ghawth site",
+                "ghawth-app"
+              ]
             }
           ]
         },
@@ -354,7 +484,12 @@
               "date": "2026-11-29",
               "state": "lost",
               "desc": "دراسات وملفات مشروع طيار",
-              "aliases": ["خطة طيار", "طيار", "Tayyar", "دراسات"]
+              "aliases": [
+                "خطة طيار",
+                "طيار",
+                "Tayyar",
+                "دراسات"
+              ]
             },
             {
               "id": "sedra",
@@ -363,7 +498,11 @@
               "date": "2026-11-30",
               "state": "lost",
               "desc": "موقع عطور بصفحة واحدة",
-              "aliases": ["سيدرا", "Sedra", "عطور"]
+              "aliases": [
+                "سيدرا",
+                "Sedra",
+                "عطور"
+              ]
             }
           ]
         },
@@ -379,7 +518,12 @@
               "date": "2026-11-28",
               "state": "lost",
               "desc": "فتنس وتغذية وحساب سعرات",
-              "aliases": ["Forge", "فورج", "الفتنس", "تغذية"]
+              "aliases": [
+                "Forge",
+                "فورج",
+                "الفتنس",
+                "تغذية"
+              ]
             },
             {
               "id": "healthtracker",
@@ -388,7 +532,12 @@
               "date": "2026-11-29",
               "state": "lost",
               "desc": "خطوات وسعرات ومياه وتنبيهات",
-              "aliases": ["متتبع الصحة", "الصحة", "Health", "mekky health"]
+              "aliases": [
+                "متتبع الصحة",
+                "الصحة",
+                "Health",
+                "mekky health"
+              ]
             }
           ]
         },
@@ -404,7 +553,11 @@
               "date": "2026-11-29",
               "state": "lost",
               "desc": "محرر صور أوفلاين بالعربي",
-              "aliases": ["Photoshot", "فوتوشوت", "محرر الصور"]
+              "aliases": [
+                "Photoshot",
+                "فوتوشوت",
+                "محرر الصور"
+              ]
             },
             {
               "id": "pdfconv",
@@ -413,7 +566,12 @@
               "date": "2026-11-29",
               "state": "lost",
               "desc": "تحويل صور وملفات لـ PDF",
-              "aliases": ["محول PDF", "محوّل PDF", "PDF", "converter"]
+              "aliases": [
+                "محول PDF",
+                "محوّل PDF",
+                "PDF",
+                "converter"
+              ]
             },
             {
               "id": "cv",
@@ -422,7 +580,12 @@
               "date": "2026-12-01",
               "state": "lost",
               "desc": "سيرة ذاتية عربي وإنجليزي",
-              "aliases": ["CV", "السيرة الذاتية", "البورتفوليو", "portfolio"]
+              "aliases": [
+                "CV",
+                "السيرة الذاتية",
+                "البورتفوليو",
+                "portfolio"
+              ]
             },
             {
               "id": "aflam",
@@ -431,7 +594,12 @@
               "date": "2026-12-04",
               "state": "lost",
               "desc": "كتالوج أفلام أكشن ودراما وكوميدي",
-              "aliases": ["أفلام", "Aflam", "movies", "افلام"]
+              "aliases": [
+                "أفلام",
+                "Aflam",
+                "movies",
+                "افلام"
+              ]
             }
           ]
         }
