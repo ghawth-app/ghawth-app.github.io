@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-10",
   "title": "أرشيف مكي",
   "subtitle": "كل التطبيقات والمواقع اللي عملناها",
   "folders": [
@@ -51,9 +51,9 @@
           "name": "غوث",
           "type": "app",
           "pkg": "com.mekky.ghawth",
-          "ver": "1.14",
-          "date": "2026-12-07",
-          "file": "Ghawth-1.14.apk.txt",
+          "ver": "1.35",
+          "date": "2026-12-08",
+          "file": "Ghawth-1.35.apk.txt",
           "state": "saved",
           "desc": "قرآن وأذان وسيرة كاملة وقصص الأنبياء واستماع",
           "aliases": [
@@ -67,9 +67,9 @@
           "name": "غوث التلاوة",
           "type": "app",
           "pkg": "com.mekky.ghawth.tilawa",
-          "ver": "1.1",
-          "date": "2026-12-07",
-          "file": "Ghawth-Tilawa-1.1.apk.txt",
+          "ver": "1.10",
+          "date": "2026-12-08",
+          "file": "Ghawth-Tilawa-1.10.apk.txt",
           "state": "saved",
           "desc": "تقرأ الآيات والتطبيق يعلّم الكلمات اللي غلطت فيها",
           "aliases": [
@@ -92,11 +92,11 @@
           "id": "mekkygames",
           "name": "ألعاب مكي",
           "type": "app",
-          "ver": "1.0",
-          "date": "2026-12-01",
-          "file": "MekkyGames.apk",
-          "state": "lost",
-          "desc": "٥٢ لعبة في تطبيق واحد",
+          "ver": "2.0",
+          "date": "2026-12-09",
+          "file": "MekkyGames-2.apk.txt",
+          "state": "saved",
+          "desc": "٣٤ لعبة: مغامرات وطبخ وكلاسيك ومقالب",
           "aliases": [
             "ألعاب مكي",
             "العاب مكي",
@@ -167,6 +167,37 @@
             "الاختلافات",
             "Difference",
             "Games_Difference"
+          ]
+        },
+        {
+          "id": "mekkyfarm",
+          "name": "مزرعة مكي",
+          "type": "app",
+          "ver": "2.1",
+          "date": "2026-12-09",
+          "file": "farm-v2.1.apk.txt",
+          "state": "saved",
+          "desc": "لعبة مزرعة: زرع وحيوانات ومصانع وسوق وتوسيع الأرض",
+          "aliases": [
+            "مزرعة مكي",
+            "المزرعة",
+            "مزرعة",
+            "MekkyFarm",
+            "farm"
+          ]
+        },
+        {
+          "id": "hareb",
+          "name": "هارب",
+          "type": "app",
+          "ver": "1.1",
+          "date": "2026-12-07",
+          "file": "hareb-1.1.apk.txt",
+          "state": "saved",
+          "desc": "لعبة مغامرات: ١١ مرحلة وزعيم ووحش وعربية وقنص وحفر",
+          "aliases": [
+            "هارب",
+            "Hareb"
           ]
         }
       ]
@@ -252,11 +283,11 @@
           "id": "genius",
           "name": "Genius",
           "type": "app",
-          "ver": "1.2",
-          "date": "2026-12-07",
-          "file": "Genius-v1.2.apk.txt",
+          "ver": "2.0",
+          "date": "2026-12-09",
+          "file": "Genius-final3.apk.txt",
           "state": "saved",
-          "desc": "قواعد الإنجليزي A1–C1 + قسم كلمات وامتحانات وشهادة وتنبيه يومي",
+          "desc": "قواعد وكلمات إنجليزي 58 درس + بنك كلمات لكل مستوى وجمل مترجمة وامتحانات وكتابة بالإيد",
           "aliases": [
             "Genius",
             "جينيس",
@@ -403,6 +434,53 @@
             "MosaedMekky",
             "المساعد الصوتي"
           ]
+        },
+        {
+          "id": "waraqa",
+          "name": "ورقة",
+          "type": "app",
+          "ver": "1.0",
+          "date": "2026-12-07",
+          "file": "waraqa-1.0.apk.txt",
+          "state": "saved",
+          "desc": "تصوّر الورقة فيطلّع نصها، تعدّله وتترجمه وتحفظه",
+          "aliases": [
+            "ورقة",
+            "قارئ الورق",
+            "Waraqa",
+            "القارئ"
+          ]
+        },
+        {
+          "id": "alhafiza",
+          "name": "الحافظة",
+          "type": "app",
+          "ver": "1.1",
+          "date": "2026-12-08",
+          "file": "Alhafiza-1.1.apk.txt",
+          "state": "saved",
+          "desc": "خزنة للصور والفيديو والنصوص بباسورد وبصمة، وتستعيدها للموبايل",
+          "aliases": [
+            "الحافظة",
+            "Alhafiza",
+            "الخزنة"
+          ]
+        },
+        {
+          "id": "workteam",
+          "name": "فريق الشغل",
+          "type": "app",
+          "ver": "4",
+          "date": "2026-12-09",
+          "file": "work-team-v4.apk.txt",
+          "state": "saved",
+          "desc": "تكتب طلباتك مرة واحدة والفريق ينفّذ ويراجع ويسلّم",
+          "aliases": [
+            "فريق الشغل",
+            "work team",
+            "WorkTeam",
+            "الشغل"
+          ]
         }
       ]
     },
@@ -537,6 +615,21 @@
                 "Health",
                 "mekky health"
               ]
+            },
+            {
+              "id": "englishcoach",
+              "name": "مدرّب الإنجليزي",
+              "type": "site",
+              "date": "2026-12-09",
+              "state": "live",
+              "url": "https://ghawth-app.github.io/english-coach/",
+              "desc": "تكتب أو تتكلم وهو يصحّح وينطق ويخلّيك تردد وراه",
+              "aliases": [
+                "مدرّب الإنجليزي",
+                "مدرب الانجليزي",
+                "English Coach",
+                "المدرب"
+              ]
             }
           ]
         },
@@ -598,6 +691,48 @@
                 "Aflam",
                 "movies",
                 "افلام"
+              ]
+            },
+            {
+              "id": "ibdaaoffice",
+              "name": "مكتب إبداع — فريق المساعدين",
+              "type": "site",
+              "date": "2026-12-08",
+              "state": "live",
+              "url": "https://ghawth-app.github.io/ibdaa-office/",
+              "desc": "مكتب فيه فريق مساعدين مقسّم بالشغل",
+              "aliases": [
+                "مكتب إبداع",
+                "إبداع",
+                "Ibdaa",
+                "فريق المساعدين"
+              ]
+            },
+            {
+              "id": "workteamsite",
+              "name": "فريق الشغل (الموقع)",
+              "type": "site",
+              "date": "2026-12-09",
+              "state": "live",
+              "url": "https://ghawth-app.github.io/work-team/",
+              "desc": "نفس تطبيق فريق الشغل من المتصفح",
+              "aliases": [
+                "فريق الشغل موقع",
+                "work team site"
+              ]
+            },
+            {
+              "id": "farmsite",
+              "name": "مزرعة مكي (الموقع)",
+              "type": "site",
+              "date": "2026-12-09",
+              "state": "live",
+              "url": "https://ghawth-app.github.io/farm/",
+              "desc": "لعبة المزرعة تفتح من المتصفح وتكمّل من نفس التقدم",
+              "aliases": [
+                "مزرعة موقع",
+                "farm site",
+                "المزرعة موقع"
               ]
             }
           ]
