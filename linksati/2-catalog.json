@@ -1,0 +1,951 @@
+{
+ "schema": 2,
+ "updated": "2026-12-11",
+ "title": "لينكاتي",
+ "subtitle": "كل تطبيقاتي ومواقعي",
+ "sections": [
+  {
+   "id": "games",
+   "title": "الألعاب",
+   "icon": "🎮"
+  },
+  {
+   "id": "deen",
+   "title": "ديني",
+   "icon": "🕌"
+  },
+  {
+   "id": "edu",
+   "title": "تعليمي",
+   "icon": "🎓"
+  },
+  {
+   "id": "money",
+   "title": "حسابات وفلوس",
+   "icon": "💰"
+  },
+  {
+   "id": "tools",
+   "title": "أدوات",
+   "icon": "🧰"
+  },
+  {
+   "id": "sites",
+   "title": "مواقع",
+   "icon": "🌐"
+  }
+ ],
+ "items": [
+  {
+   "id": "elgheit",
+   "name": "الغيط",
+   "type": "app",
+   "sec": "games",
+   "ver": "1.0",
+   "desc": "مزرعة إيزومتريك على نمط Township: أرض مربعات، بيت ومخزن ومخبز وسوق وبئر وحظيرة، زرع وحصاد ومستويات وتوسيع.",
+   "pkg": "com.mekky.elgheit",
+   "file": "el-gheit.apk",
+   "url": null,
+   "state": "saved",
+   "aliases": [
+    "الغيط",
+    "El Gheit",
+    "الجيت",
+    "township"
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "id": "lawoffice",
+   "name": "مكتب المحاماة",
+   "type": "app",
+   "sec": "games",
+   "ver": "1.0",
+   "desc": "لعبة مكتب محاماة بالعربي: تخلّص ورق وقضايا، توظّف محامين وسكرتارية، والمكتب يكبر. تشتغل أوفلاين.",
+   "pkg": "com.mekky.lawoffice",
+   "file": "law-office-game-v1.apk",
+   "url": null,
+   "state": "saved",
+   "aliases": [
+    "مكتب المحاماة",
+    "محاماة",
+    "law office"
+   ],
+   "date": "2026-12-10"
+  },
+  {
+   "id": "mazraa",
+   "name": "مزرعة الخير",
+   "type": "app",
+   "sec": "games",
+   "ver": "2.0",
+   "desc": "زرع وحصاد وحيوانات بأصوات حقيقية وسوق وتوسيع الأرض (مزرعة مكي سابقًا).",
+   "pkg": "com.ghawth.mazraat",
+   "file": "مزرعة-الخير-v2.apk",
+   "url": null,
+   "state": "saved",
+   "aliases": [
+    "مزرعة الخير",
+    "مزرعة مكي",
+    "MekkyFarm",
+    "farm",
+    "فارم"
+   ],
+   "date": "2026-12-10"
+  },
+  {
+   "id": "mekkygames",
+   "name": "ألعاب مكي",
+   "type": "app",
+   "sec": "games",
+   "ver": "2.0",
+   "desc": "٣٤ لعبة أوفلاين: مغامرات وطبخ وكلاسيك ومقالب وحرب.",
+   "pkg": null,
+   "file": "MekkyGames-2.apk",
+   "url": null,
+   "state": "saved",
+   "aliases": [
+    "ألعاب مكي",
+    "MekkyGames",
+    "الالعاب",
+    "ألعاب"
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "id": "egp",
+   "name": "إمبراطورية الجنيه",
+   "type": "app",
+   "sec": "games",
+   "ver": "1.0",
+   "desc": "لعبة ملف واحد: تبدأ من صفر وتبني إمبراطورية بالجنيه. تشتغل من غير نت.",
+   "pkg": null,
+   "file": "egp-empire-offline.html",
+   "url": null,
+   "state": "saved",
+   "aliases": [
+    "إمبراطورية الجنيه",
+    "egp empire",
+    "الجنيه"
+   ],
+   "date": "2026-12-10"
+  },
+  {
+   "id": "hareb",
+   "name": "هارب",
+   "type": "app",
+   "sec": "games",
+   "ver": "1.1",
+   "desc": "لعبة مغامرات 3D: ١١ مرحلة وزعيم ووحش وعربية وقنص وحفر.",
+   "pkg": null,
+   "file": "hareb-1.1.apk",
+   "url": null,
+   "state": "cancelled",
+   "aliases": [
+    "هارب",
+    "Hareb"
+   ],
+   "date": "2026-12-05"
+  },
+  {
+   "id": "shafik",
+   "name": "عم شفيق",
+   "type": "app",
+   "sec": "games",
+   "ver": "2.1",
+   "desc": "لعبة عربيات في شوارع مصر (اتلغت بعد ما بقى اسمها سمارة).",
+   "pkg": null,
+   "file": "Shafik-v2.1.apk",
+   "url": null,
+   "state": "lost",
+   "aliases": [
+    "عم شفيق",
+    "Shafik",
+    "جيص",
+    "Gees"
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "id": "quiz",
+   "name": "لعبة الأسئلة",
+   "type": "app",
+   "sec": "games",
+   "ver": "2.0",
+   "desc": "كويز جماعي بكود روم وصوت، و٢٠٧ أسئلة (اتلغت).",
+   "pkg": null,
+   "file": "quiz-v2.apk",
+   "url": null,
+   "state": "lost",
+   "aliases": [
+    "لعبة الأسئلة",
+    "quiz",
+    "كويز"
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "id": "tuktuk",
+   "name": "توك توك حبظلم",
+   "type": "app",
+   "sec": "games",
+   "ver": "1.2",
+   "desc": "توصيل ركاب وتحصيل الأجرة في شوارع مصر، مراحل ونهار وليل (اتلغت).",
+   "pkg": null,
+   "file": "TukTuk-Habzalam-v1.2.apk",
+   "url": null,
+   "state": "lost",
+   "aliases": [
+    "توك توك",
+    "TukTuk",
+    "حبظلم"
+   ],
+   "date": "2026-12-05"
+  },
+  {
+   "id": "difference",
+   "name": "ألعاب الاختلافات",
+   "type": "app",
+   "sec": "games",
+   "ver": "2.0",
+   "desc": "١٢ مرحلة اختلافات بصور حقيقية: سهل ومتوسط وصعب (اتلغت).",
+   "pkg": null,
+   "file": "Games_Difference_Photo-v2.html",
+   "url": null,
+   "state": "lost",
+   "aliases": [
+    "الاختلافات",
+    "difference",
+    "spot the difference"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "tadabbur",
+   "name": "تدبر",
+   "type": "app",
+   "sec": "deen",
+   "ver": "4.1",
+   "desc": "المصحف والأذان والأذكار والتسميع (النور الكبير سابقًا).",
+   "pkg": "com.mekky.tadabbur",
+   "file": "Tadabbur-4.1.apk",
+   "url": null,
+   "state": "saved",
+   "aliases": [
+    "تدبر",
+    "تدبّر",
+    "Tadabbur",
+    "النور",
+    "النور الكبير",
+    "المصحف"
+   ],
+   "date": "2026-12-06"
+  },
+  {
+   "id": "ghawth",
+   "name": "غوث",
+   "type": "app",
+   "sec": "deen",
+   "ver": "1.35",
+   "desc": "قرآن وأذان وسيرة كاملة وقصص الأنبياء واستماع أوفلاين.",
+   "pkg": "com.mekky.ghawth",
+   "file": "Ghawth-1.35.apk",
+   "url": null,
+   "state": "saved",
+   "aliases": [
+    "غوث",
+    "Ghawth"
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "id": "tilawa",
+   "name": "غوث التلاوة",
+   "type": "app",
+   "sec": "deen",
+   "ver": "1.10",
+   "desc": "تقرأ الآيات والتطبيق يعلّم الكلمات اللي غلطت فيها.",
+   "pkg": "com.mekky.ghawth.tilawa",
+   "file": "Ghawth-Tilawa-1.10.apk",
+   "url": null,
+   "state": "saved",
+   "aliases": [
+    "غوث التلاوة",
+    "تلاوة",
+    "Tilawa"
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "id": "alnoorwalls",
+   "name": "خلفيات النور",
+   "type": "app",
+   "sec": "deen",
+   "ver": "1.0",
+   "desc": "خلفيات للفون بتتحرك وتتحفظ.",
+   "pkg": "com.mekky.alnoorwalls",
+   "file": "AlNoorWalls.apk",
+   "url": null,
+   "state": "lost",
+   "aliases": [
+    "خلفيات النور",
+    "AlNoorWalls",
+    "خلفيات"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "id": "genius",
+   "name": "Genius",
+   "type": "app",
+   "sec": "edu",
+   "ver": "2.0",
+   "desc": "قواعد وكلمات إنجليزي: ٥٨ درس، بنك كلمات لكل مستوى، جمل مترجمة وامتحانات.",
+   "pkg": null,
+   "file": "Genius-final3.apk",
+   "url": null,
+   "state": "saved",
+   "aliases": [
+    "Genius",
+    "جينيس",
+    "قواعد",
+    "English grammar"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "id": "safrouta",
+   "name": "سفروتة",
+   "type": "app",
+   "sec": "edu",
+   "ver": "1.5",
+   "desc": "مساعد إنجليزي بالصوت أوفلاين.",
+   "pkg": null,
+   "file": "safrouta-1.5.apk",
+   "url": null,
+   "state": "saved",
+   "aliases": [
+    "سفروتة",
+    "سفروته",
+    "Safrouta"
+   ],
+   "date": "2026-12-06"
+  },
+  {
+   "id": "english",
+   "name": "English",
+   "type": "app",
+   "sec": "edu",
+   "ver": "3.0",
+   "desc": "إنجليزي من الصفر لحد C2 (اتلغى).",
+   "pkg": null,
+   "file": "English-v3.0.apk",
+   "url": null,
+   "state": "lost",
+   "aliases": [
+    "English",
+    "الإنجليزي",
+    "english app"
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "id": "hagma",
+   "name": "هجمة",
+   "type": "app",
+   "sec": "edu",
+   "ver": "1.1",
+   "desc": "مواعيد مباريات وملاعب.",
+   "pkg": null,
+   "file": "Hagma-v1.1.apk",
+   "url": null,
+   "state": "lost",
+   "aliases": [
+    "هجمة",
+    "Hagma",
+    "مباريات"
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "id": "techno",
+   "name": "Techno — نتائج المدرسة",
+   "type": "app",
+   "sec": "edu",
+   "ver": "1.0",
+   "desc": "نتائج الطلبة ودرجاتهم بشكل واضح بألوان.",
+   "pkg": null,
+   "file": "Techno.apk",
+   "url": null,
+   "state": "lost",
+   "aliases": [
+    "Techno",
+    "تكنو",
+    "نتائج المدرسة",
+    "نتائج"
+   ],
+   "date": "2026-12-05"
+  },
+  {
+   "id": "sahm",
+   "name": "سهم",
+   "type": "app",
+   "sec": "money",
+   "ver": "1.0.1",
+   "desc": "فلوس وأقساط وفواتير: نظام مصرفي شخصي أوفلاين.",
+   "pkg": null,
+   "file": "Sahm-1.0.1.apk",
+   "url": null,
+   "state": "lost",
+   "aliases": [
+    "سهم",
+    "Sahm",
+    "أقساط",
+    "فلوس"
+   ],
+   "date": "2026-12-05"
+  },
+  {
+   "id": "mo3adla",
+   "name": "معادلة",
+   "type": "app",
+   "sec": "money",
+   "ver": "1.2",
+   "desc": "٣٥٥ دالة إكسل و٤٨ معادلة بالعربي.",
+   "pkg": null,
+   "file": "mo3adla-1.2.html",
+   "url": null,
+   "state": "lost",
+   "aliases": [
+    "معادلة",
+    "Mo3adla",
+    "إكسل",
+    "Excel"
+   ],
+   "date": "2026-12-05"
+  },
+  {
+   "id": "eddety",
+   "name": "عدّتي",
+   "type": "app",
+   "sec": "money",
+   "ver": "1.0",
+   "desc": "أدوات في مكان واحد: سبحة وحاسبة وحاسبة عمر وصور لـ PDF وغيرها.",
+   "pkg": null,
+   "file": "Eddety.apk",
+   "url": null,
+   "state": "lost",
+   "aliases": [
+    "عدتي",
+    "عدّتي",
+    "Eddety",
+    "أدوات"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "id": "linksati",
+   "name": "لينكاتي",
+   "type": "app",
+   "sec": "tools",
+   "ver": "2.0",
+   "desc": "التطبيق اللي إنت فيه: كل التطبيقات والمواقع في مكان واحد، بحث ونسخ.",
+   "pkg": "com.mekky.linksati",
+   "file": "Linksati-2.0.apk",
+   "url": null,
+   "state": "saved",
+   "aliases": [
+    "لينكاتي",
+    "Linksati",
+    "اللينكات"
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "id": "daftar",
+   "name": "دفتر الشغل — ERP",
+   "type": "app",
+   "sec": "tools",
+   "ver": "1.0",
+   "desc": "دفتر شغل كامل: مخزون ومبيعات وفواتير وعملاء وتقارير، أوفلاين.",
+   "pkg": "com.daftar.erp",
+   "file": "دفتر الشغل — نظام ERP.apk",
+   "url": null,
+   "state": "saved",
+   "aliases": [
+    "دفتر الشغل",
+    "ERP",
+    "daftar",
+    "مخزون"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "id": "linktahmil",
+   "name": "لينك تحميل",
+   "type": "app",
+   "sec": "tools",
+   "ver": "1.0",
+   "desc": "تحميل فيديو من أي لينك.",
+   "pkg": "com.mekky.linktahmil",
+   "file": "link-tahmil.apk",
+   "url": null,
+   "state": "saved",
+   "aliases": [
+    "لينك تحميل",
+    "link tahmil",
+    "تحميل فيديو"
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "id": "workteam",
+   "name": "فريق الشغل",
+   "type": "app",
+   "sec": "tools",
+   "ver": "4",
+   "desc": "تكتب طلباتك مرة واحدة والفريق ينفّذ ويراجع ويسلّم.",
+   "pkg": null,
+   "file": "work-team-v4.apk",
+   "url": null,
+   "state": "saved",
+   "aliases": [
+    "فريق الشغل",
+    "work team",
+    "الفريق"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "id": "maktab",
+   "name": "المكتب — السيد المدير",
+   "type": "app",
+   "sec": "tools",
+   "ver": "2.0",
+   "desc": "مكتب 3D بالموظفين وأوضة ملفات، تكتب الأمر وينفّذ.",
+   "pkg": null,
+   "file": "Maktab-almudara-2.0.apk",
+   "url": null,
+   "state": "saved",
+   "aliases": [
+    "المكتب",
+    "السيد المدير",
+    "Mr Manager",
+    "maktab"
+   ],
+   "date": "2026-12-06"
+  },
+  {
+   "id": "alhafiza",
+   "name": "الحافظة",
+   "type": "app",
+   "sec": "tools",
+   "ver": "1.1",
+   "desc": "خزنة للصور والفيديو والنصوص بباسورد وبصمة، وتستعيدها للموبايل.",
+   "pkg": null,
+   "file": "Alhafiza-1.1.apk",
+   "url": null,
+   "state": "saved",
+   "aliases": [
+    "الحافظة",
+    "Alhafiza",
+    "خزنة"
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "id": "waraqa",
+   "name": "ورقة",
+   "type": "app",
+   "sec": "tools",
+   "ver": "1.0",
+   "desc": "تصوّر الورقة فيطلّع نصها، تعدّله وتترجمه وتحفظه.",
+   "pkg": null,
+   "file": "waraqa-1.0.apk",
+   "url": null,
+   "state": "saved",
+   "aliases": [
+    "ورقة",
+    "Waraqa",
+    "OCR",
+    "قارئ الورق"
+   ],
+   "date": "2026-12-07"
+  },
+  {
+   "id": "archive",
+   "name": "أرشيف مكي",
+   "type": "app",
+   "sec": "tools",
+   "ver": "1.1",
+   "desc": "النسخة القديمة من الأرشيف اللي لينكاتي بقت مكانها.",
+   "pkg": "com.mekky.archive",
+   "file": "MekkyArchive-1.1.apk",
+   "url": null,
+   "state": "saved",
+   "aliases": [
+    "أرشيف مكي",
+    "Mekky Archive",
+    "الأرشيف"
+   ],
+   "date": "2026-12-07"
+  },
+  {
+   "id": "commandcenter",
+   "name": "Command Center",
+   "type": "app",
+   "sec": "tools",
+   "ver": "1.0",
+   "desc": "لوحة متابعة كل الشغل مع إنستنكت.",
+   "pkg": null,
+   "file": "CommandCenter.apk",
+   "url": null,
+   "state": "lost",
+   "aliases": [
+    "Command Center",
+    "لوحة المتابعة"
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "id": "steps",
+   "name": "خطواتي",
+   "type": "app",
+   "sec": "tools",
+   "ver": "2.0",
+   "desc": "عداد خطوات وحرق وسعرات.",
+   "pkg": null,
+   "file": "Steps.apk",
+   "url": null,
+   "state": "lost",
+   "aliases": [
+    "خطواتي",
+    "Steps",
+    "خطوات"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "mosaed",
+   "name": "مساعدي",
+   "type": "app",
+   "sec": "tools",
+   "ver": "1.1",
+   "desc": "مساعد صوتي للمكالمات والرسايل والتنبيهات.",
+   "pkg": null,
+   "file": "MosaedMekky-v1.1.apk",
+   "url": null,
+   "state": "lost",
+   "aliases": [
+    "مساعدي",
+    "Mosaed",
+    "مساعد مكي"
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "id": "mughayyir",
+   "name": "مغيّر الصوت",
+   "type": "app",
+   "sec": "tools",
+   "ver": "1.1",
+   "desc": "تسجيل وتغيير الصوت بمؤثرات.",
+   "pkg": null,
+   "file": "Mughayyir-Alsawt-v1.1.apk",
+   "url": null,
+   "state": "lost",
+   "aliases": [
+    "مغير الصوت",
+    "مغيّر الصوت",
+    "voice changer"
+   ],
+   "date": "2026-12-06"
+  },
+  {
+   "id": "mizan",
+   "name": "ميزان — الأسئلة القانونية",
+   "type": "site",
+   "sec": "sites",
+   "ver": null,
+   "desc": "مرجع للقانون المصري: ١٤ قسم، أسئلة وأجوبة مشروحة بمصادرها، امتحانات ومسارات تأهيل.",
+   "pkg": null,
+   "file": null,
+   "url": "https://ghawth-app.github.io/mizan/",
+   "state": "live",
+   "aliases": [
+    "ميزان",
+    "أسئلة قانونية",
+    "القانون المصري",
+    "mizan"
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "id": "englishcoach",
+   "name": "مدرّب الإنجليزي",
+   "type": "site",
+   "sec": "sites",
+   "ver": null,
+   "desc": "تكتب أو تتكلم وهو يصحّح وينطق ويخلّيك تردد وراه.",
+   "pkg": null,
+   "file": null,
+   "url": "https://ghawth-app.github.io/english-coach/",
+   "state": "live",
+   "aliases": [
+    "مدرّب الإنجليزي",
+    "مدرب الانجليزي",
+    "English Coach"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "id": "lawofficeonline",
+   "name": "مكتب المحاماة أونلاين",
+   "type": "site",
+   "sec": "sites",
+   "ver": null,
+   "desc": "نفس لعبة المكتب بس أونلاين: حساب وباسورد ومكتبك محفوظ على السيرفر.",
+   "pkg": null,
+   "file": null,
+   "url": "https://ghawth-app.github.io/law-office-game/",
+   "state": "live",
+   "aliases": [
+    "مكتب المحاماة اونلاين",
+    "law office online"
+   ],
+   "date": "2026-12-10"
+  },
+  {
+   "id": "farmsite",
+   "name": "مزرعة مكي (الموقع)",
+   "type": "site",
+   "sec": "sites",
+   "ver": null,
+   "desc": "لعبة المزرعة تفتح من المتصفح وتكمّل من نفس التقدم.",
+   "pkg": null,
+   "file": null,
+   "url": "https://ghawth-app.github.io/farm/",
+   "state": "live",
+   "aliases": [
+    "مزرعة مكي",
+    "farm site",
+    "المزرعة"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "id": "workteamsite",
+   "name": "فريق الشغل (الموقع)",
+   "type": "site",
+   "sec": "sites",
+   "ver": null,
+   "desc": "نفس تطبيق فريق الشغل من المتصفح.",
+   "pkg": null,
+   "file": null,
+   "url": "https://ghawth-app.github.io/work-team/",
+   "state": "live",
+   "aliases": [
+    "فريق الشغل موقع",
+    "work team site"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "id": "ibdaaoffice",
+   "name": "مكتب إبداع — فريق المساعدين",
+   "type": "site",
+   "sec": "sites",
+   "ver": null,
+   "desc": "مكتب فيه فريق مساعدين مقسّم بالشغل.",
+   "pkg": null,
+   "file": null,
+   "url": "https://ghawth-app.github.io/ibdaa-office/",
+   "state": "live",
+   "aliases": [
+    "مكتب إبداع",
+    "إبداع",
+    "Ibdaa"
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "id": "ghawthsite",
+   "name": "موقع غوث",
+   "type": "site",
+   "sec": "sites",
+   "ver": null,
+   "desc": "صفحة تحميل تطبيق غوث.",
+   "pkg": null,
+   "file": null,
+   "url": "https://ghawth-app.github.io/",
+   "state": "live",
+   "aliases": [
+    "موقع غوث",
+    "Ghawth site"
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "id": "quransite",
+   "name": "موقع القرآن والتجويد",
+   "type": "site",
+   "sec": "sites",
+   "ver": null,
+   "desc": "قراء وتسميع وقواعد تجويد.",
+   "pkg": null,
+   "file": null,
+   "url": null,
+   "state": "lost",
+   "aliases": [
+    "موقع القرآن",
+    "التجويد",
+    "quran site"
+   ],
+   "date": "2026-11-28"
+  },
+  {
+   "id": "tayyarplan",
+   "name": "خطة طيار",
+   "type": "site",
+   "sec": "sites",
+   "ver": null,
+   "desc": "دراسات وملفات مشروع طيار للتوصيل.",
+   "pkg": null,
+   "file": null,
+   "url": null,
+   "state": "lost",
+   "aliases": [
+    "خطة طيار",
+    "طيار",
+    "Tayyar"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": "sedra",
+   "name": "سيدرا للعطور",
+   "type": "site",
+   "sec": "sites",
+   "ver": null,
+   "desc": "موقع عطور بصفحة واحدة.",
+   "pkg": null,
+   "file": null,
+   "url": null,
+   "state": "lost",
+   "aliases": [
+    "سيدرا",
+    "Sedra",
+    "عطور"
+   ],
+   "date": "2026-11-30"
+  },
+  {
+   "id": "forge",
+   "name": "Forge",
+   "type": "site",
+   "sec": "sites",
+   "ver": null,
+   "desc": "فتنس وتغذية وحساب سعرات.",
+   "pkg": null,
+   "file": null,
+   "url": null,
+   "state": "lost",
+   "aliases": [
+    "Forge",
+    "فورج",
+    "الفتنس"
+   ],
+   "date": "2026-11-28"
+  },
+  {
+   "id": "healthtracker",
+   "name": "متتبع الصحة",
+   "type": "site",
+   "sec": "sites",
+   "ver": null,
+   "desc": "خطوات وسعرات ومياه وتنبيهات.",
+   "pkg": null,
+   "file": null,
+   "url": null,
+   "state": "lost",
+   "aliases": [
+    "متتبع الصحة",
+    "الصحة",
+    "Health"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": "photoshot",
+   "name": "Photoshot",
+   "type": "site",
+   "sec": "sites",
+   "ver": null,
+   "desc": "محرر صور أوفلاين بالعربي.",
+   "pkg": null,
+   "file": null,
+   "url": null,
+   "state": "lost",
+   "aliases": [
+    "Photoshot",
+    "فوتوشوت",
+    "محرر الصور"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": "pdfconv",
+   "name": "محوّل PDF",
+   "type": "site",
+   "sec": "sites",
+   "ver": null,
+   "desc": "تحويل صور وملفات لـ PDF.",
+   "pkg": null,
+   "file": null,
+   "url": null,
+   "state": "lost",
+   "aliases": [
+    "محول PDF",
+    "PDF",
+    "converter"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": "cv",
+   "name": "الـCV والبورتفوليو",
+   "type": "site",
+   "sec": "sites",
+   "ver": null,
+   "desc": "سيرة ذاتية عربي وإنجليزي وبورتفوليو.",
+   "pkg": null,
+   "file": null,
+   "url": null,
+   "state": "lost",
+   "aliases": [
+    "CV",
+    "السيرة الذاتية",
+    "البورتفوليو"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "id": "aflam",
+   "name": "أفلام Aflam",
+   "type": "site",
+   "sec": "sites",
+   "ver": null,
+   "desc": "كتالوج أفلام أكشن ودراما وكوميدي.",
+   "pkg": null,
+   "file": null,
+   "url": null,
+   "state": "lost",
+   "aliases": [
+    "أفلام",
+    "Aflam",
+    "movies"
+   ],
+   "date": "2026-12-04"
+  }
+ ]
+}

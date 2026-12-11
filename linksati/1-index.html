@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0A1020">
+<title>لينكاتي — كل تطبيقاتي ومواقعي</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{overflow-x:hidden;
+  font-family:"Segoe UI","Noto Kufi Arabic",Tahoma,system-ui,-apple-system,sans-serif;
+  background:#0A1020;
+  background-image:radial-gradient(900px 500px at 85% -8%, #17335f 0%, rgba(10,16,32,0) 60%),
+                   radial-gradient(700px 420px at 0% 0%, #122544 0%, rgba(10,16,32,0) 55%);
+  background-attachment:fixed;
+  color:#E9EFFA;min-height:100vh;
+  padding-bottom:40px;
+}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+header.top{
+  position:sticky;top:0;z-index:20;
+  background:rgba(10,16,32,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid #1E2C46;
+}
+.head{display:flex;align-items:center;gap:12px;padding:14px 0 10px}
+.mark{
+  width:46px;height:46px;border-radius:14px;flex:0 0 auto;
+  background:linear-gradient(145deg,#3B82F6,#1D4ED8);
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 6px 18px rgba(59,130,246,.35);
+}
+.mark svg{width:24px;height:24px}
+h1{font-size:22px;margin:0;letter-spacing:.2px;font-weight:800}
+.sub{margin:2px 0 0;font-size:12.5px;color:#93A5C0}
+.pill{
+  margin-inline-start:auto;font-size:13px;font-weight:700;color:#BFD4F5;
+  background:#152441;border:1px solid #26395C;border-radius:999px;padding:7px 13px;white-space:nowrap;
+}
+.search{position:relative;margin:0 0 10px}
+.search input{
+  width:100%;padding:13px 44px 13px 16px;border-radius:14px;
+  background:#111C31;border:1px solid #24334F;color:#E9EFFA;font-size:15px;
+  font-family:inherit;outline:none;
+}
+.search input::placeholder{color:#7C8FAB}
+.search input:focus{border-color:#3B82F6;box-shadow:0 0 0 3px rgba(59,130,246,.18)}
+.sicon{position:absolute;inset-inline-end:14px;top:50%;transform:translateY(-50%);color:#7C8FAB;font-size:17px}
+nav.tabs{display:flex;gap:8px;overflow-x:auto;padding:0 0 12px;scrollbar-width:none;
+  -webkit-mask-image:linear-gradient(to left,#000 88%,transparent 100%);mask-image:linear-gradient(to left,#000 88%,transparent 100%)}
+nav.tabs::-webkit-scrollbar{display:none}
+.tab{
+  flex:0 0 auto;border:1px solid #24334F;background:#111C31;color:#C6D4EA;
+  padding:8px 12px;border-radius:999px;font-size:13px;font-family:inherit;cursor:pointer;
+  display:flex;align-items:center;gap:7px;transition:.15s;
+}
+.tab b{font-weight:700;font-size:11.5px;color:#8FA3BF;background:#0C1729;border-radius:999px;padding:1px 7px}
+.tab.on{background:linear-gradient(145deg,#3B82F6,#2563EB);border-color:#3B82F6;color:#fff;box-shadow:0 6px 16px rgba(37,99,235,.3)}
+.tab.on b{background:rgba(255,255,255,.22);color:#fff}
+main{padding-top:16px}
+.sec{margin-bottom:26px}
+.sechead{display:flex;align-items:center;gap:9px;margin:0 0 12px;padding-inline-start:2px}
+.sechead h2{font-size:16.5px;margin:0;font-weight:800}
+.sechead .n{font-size:12px;color:#8FA3BF;background:#131F36;border:1px solid #22314F;border-radius:999px;padding:2px 9px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+@media(min-width:720px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1080px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{
+  background:linear-gradient(180deg,#15223A,#111A2C);
+  border:1px solid #23324E;border-radius:18px;padding:14px;
+  display:flex;flex-direction:column;gap:9px;transition:.15s;min-width:0;overflow:hidden;
+}
+.card:hover{border-color:#33507F;transform:translateY(-2px)}
+.crow{display:flex;align-items:flex-start;gap:10px;min-width:0}
+.tile{
+  width:40px;height:40px;flex:0 0 auto;border-radius:12px;display:flex;align-items:center;justify-content:center;
+  background:#0E1930;border:1px solid #24334F;color:#5FA0FF;
+}
+.tile svg{width:22px;height:22px}
+.secico{display:flex;align-items:center;color:#5FA0FF}
+.secico svg{width:19px;height:19px}
+.tab svg{width:15px;height:15px;opacity:.95}
+.ttl{min-width:0;flex:1}
+.ttl h3{margin:0;font-size:15.5px;font-weight:800;line-height:1.35}
+.meta-line{font-size:11.5px;color:#8FA3BF;margin-top:2px}
+.chip{font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;white-space:nowrap;flex:0 0 auto}
+.chip.ok{color:#6EE7A8;background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.35)}
+.chip.warn{color:#FBBF6B;background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.35)}
+.chip.bad{color:#F9A8B4;background:rgba(239,68,68,.12);border:1px solid rgba(239,68,68,.32)}
+.desc{margin:0;font-size:13px;line-height:1.65;color:#B9C8DE}
+.rows{display:flex;flex-direction:column;gap:6px;margin-top:2px}
+.row{
+  display:flex;align-items:center;gap:8px;min-width:0;background:#0C1729;border:1px solid #1D2B45;
+  border-radius:11px;padding:6px 8px;
+}
+.lab{font-size:10.5px;color:#7C8FAB;flex:0 0 auto;font-weight:700}
+code{
+  font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:11.5px;color:#CFE0F7;
+  unicode-bidi:plaintext;text-align:start;flex:1;min-width:0;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+}
+.btn{
+  flex:0 0 auto;border:1px solid #2C4468;background:#16233B;color:#BFD4F5;font-family:inherit;
+  font-size:11.5px;font-weight:700;padding:5px 10px;border-radius:8px;cursor:pointer;transition:.15s;
+}
+.btn:hover{background:#1D2E4C;border-color:#3B82F6;color:#fff}
+.btn.go{background:linear-gradient(145deg,#3B82F6,#2563EB);border-color:#3B82F6;color:#fff}
+.empty{text-align:center;color:#8FA3BF;padding:40px 0;font-size:14px}
+footer{border-top:1px solid #1E2C46;margin-top:10px;padding:16px 0 0;color:#8FA3BF;font-size:12px;line-height:1.9}
+footer b{color:#C6D4EA}
+#toast{
+  position:fixed;inset-inline:0;bottom:26px;margin:auto;width:max-content;max-width:88%;
+  background:#1D2E4C;border:1px solid #3B82F6;color:#fff;font-size:13px;font-weight:700;
+  padding:10px 18px;border-radius:999px;opacity:0;pointer-events:none;transition:.2s;z-index:50;
+  box-shadow:0 10px 30px rgba(0,0,0,.45);
+}
+#toast.show{opacity:1;transform:translateY(-4px)}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="head">
+      <div class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1L11 4.9"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l2-1.9"/></svg></div>
+      <div><h1>لينكاتي</h1><p class="sub">كل تطبيقاتي ومواقعي في مكان واحد</p></div>
+      <span class="pill" id="total"></span>
+    </div>
+    <div class="search"><input id="q" placeholder="دوّر بالاسم أو الوصف…" autocomplete="off" spellcheck="false"><span class="sicon"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></span></div>
+    <nav class="tabs" id="tabs"></nav>
+  </div>
+</header>
+<div class="wrap"><main id="grid"></main>
+<footer>
+  <b>متاح</b> = الملف اتبعتلك وسليم &nbsp;·&nbsp; <b>الملف ضاع</b> = اتلغى من التخزين وملوش لينك &nbsp;·&nbsp; <b>ملغي</b> = وقفناه بقرارك<br>
+  كل حاجة اتعملت من أول يوم لحد النهارده في مكان واحد. التطبيق بيشتغل من غير نت، واللينكات بتفتح في المتصفح.
+</footer></div>
+<div id="toast"></div>
+<script>
+const ITEMS = [
+{"id":"elgheit","name":"الغيط","type":"app","sec":"games","ver":"1.0","desc":"مزرعة إيزومتريك على نمط Township: أرض مربعات، بيت ومخزن ومخبز وسوق وبئر وحظيرة، زرع وحصاد ومستويات وتوسيع.","pkg":"com.mekky.elgheit","file":"el-gheit.apk","url":null,"state":"saved","aliases":["الغيط","El Gheit","الجيت","township"],"date":"2026-12-11"},
+{"id":"lawoffice","name":"مكتب المحاماة","type":"app","sec":"games","ver":"1.0","desc":"لعبة مكتب محاماة بالعربي: تخلّص ورق وقضايا، توظّف محامين وسكرتارية، والمكتب يكبر. تشتغل أوفلاين.","pkg":"com.mekky.lawoffice","file":"law-office-game-v1.apk","url":null,"state":"saved","aliases":["مكتب المحاماة","محاماة","law office"],"date":"2026-12-10"},
+{"id":"mazraa","name":"مزرعة الخير","type":"app","sec":"games","ver":"2.0","desc":"زرع وحصاد وحيوانات بأصوات حقيقية وسوق وتوسيع الأرض (مزرعة مكي سابقًا).","pkg":"com.ghawth.mazraat","file":"مزرعة-الخير-v2.apk","url":null,"state":"saved","aliases":["مزرعة الخير","مزرعة مكي","MekkyFarm","farm","فارم"],"date":"2026-12-10"},
+{"id":"mekkygames","name":"ألعاب مكي","type":"app","sec":"games","ver":"2.0","desc":"٣٤ لعبة أوفلاين: مغامرات وطبخ وكلاسيك ومقالب وحرب.","pkg":null,"file":"MekkyGames-2.apk","url":null,"state":"saved","aliases":["ألعاب مكي","MekkyGames","الالعاب","ألعاب"],"date":"2026-12-08"},
+{"id":"egp","name":"إمبراطورية الجنيه","type":"app","sec":"games","ver":"1.0","desc":"لعبة ملف واحد: تبدأ من صفر وتبني إمبراطورية بالجنيه. تشتغل من غير نت.","pkg":null,"file":"egp-empire-offline.html","url":null,"state":"saved","aliases":["إمبراطورية الجنيه","egp empire","الجنيه"],"date":"2026-12-10"},
+{"id":"hareb","name":"هارب","type":"app","sec":"games","ver":"1.1","desc":"لعبة مغامرات 3D: ١١ مرحلة وزعيم ووحش وعربية وقنص وحفر.","pkg":null,"file":"hareb-1.1.apk","url":null,"state":"cancelled","aliases":["هارب","Hareb"],"date":"2026-12-05"},
+{"id":"shafik","name":"عم شفيق","type":"app","sec":"games","ver":"2.1","desc":"لعبة عربيات في شوارع مصر (اتلغت بعد ما بقى اسمها سمارة).","pkg":null,"file":"Shafik-v2.1.apk","url":null,"state":"lost","aliases":["عم شفيق","Shafik","جيص","Gees"],"date":"2026-12-04"},
+{"id":"quiz","name":"لعبة الأسئلة","type":"app","sec":"games","ver":"2.0","desc":"كويز جماعي بكود روم وصوت، و٢٠٧ أسئلة (اتلغت).","pkg":null,"file":"quiz-v2.apk","url":null,"state":"lost","aliases":["لعبة الأسئلة","quiz","كويز"],"date":"2026-12-04"},
+{"id":"tuktuk","name":"توك توك حبظلم","type":"app","sec":"games","ver":"1.2","desc":"توصيل ركاب وتحصيل الأجرة في شوارع مصر، مراحل ونهار وليل (اتلغت).","pkg":null,"file":"TukTuk-Habzalam-v1.2.apk","url":null,"state":"lost","aliases":["توك توك","TukTuk","حبظلم"],"date":"2026-12-05"},
+{"id":"difference","name":"ألعاب الاختلافات","type":"app","sec":"games","ver":"2.0","desc":"١٢ مرحلة اختلافات بصور حقيقية: سهل ومتوسط وصعب (اتلغت).","pkg":null,"file":"Games_Difference_Photo-v2.html","url":null,"state":"lost","aliases":["الاختلافات","difference","spot the difference"],"date":"2026-12-03"},
+{"id":"tadabbur","name":"تدبر","type":"app","sec":"deen","ver":"4.1","desc":"المصحف والأذان والأذكار والتسميع (النور الكبير سابقًا).","pkg":"com.mekky.tadabbur","file":"Tadabbur-4.1.apk","url":null,"state":"saved","aliases":["تدبر","تدبّر","Tadabbur","النور","النور الكبير","المصحف"],"date":"2026-12-06"},
+{"id":"ghawth","name":"غوث","type":"app","sec":"deen","ver":"1.35","desc":"قرآن وأذان وسيرة كاملة وقصص الأنبياء واستماع أوفلاين.","pkg":"com.mekky.ghawth","file":"Ghawth-1.35.apk","url":null,"state":"saved","aliases":["غوث","Ghawth"],"date":"2026-12-08"},
+{"id":"tilawa","name":"غوث التلاوة","type":"app","sec":"deen","ver":"1.10","desc":"تقرأ الآيات والتطبيق يعلّم الكلمات اللي غلطت فيها.","pkg":"com.mekky.ghawth.tilawa","file":"Ghawth-Tilawa-1.10.apk","url":null,"state":"saved","aliases":["غوث التلاوة","تلاوة","Tilawa"],"date":"2026-12-08"},
+{"id":"alnoorwalls","name":"خلفيات النور","type":"app","sec":"deen","ver":"1.0","desc":"خلفيات للفون بتتحرك وتتحفظ.","pkg":"com.mekky.alnoorwalls","file":"AlNoorWalls.apk","url":null,"state":"lost","aliases":["خلفيات النور","AlNoorWalls","خلفيات"],"date":"2026-12-01"},
+{"id":"genius","name":"Genius","type":"app","sec":"edu","ver":"2.0","desc":"قواعد وكلمات إنجليزي: ٥٨ درس، بنك كلمات لكل مستوى، جمل مترجمة وامتحانات.","pkg":null,"file":"Genius-final3.apk","url":null,"state":"saved","aliases":["Genius","جينيس","قواعد","English grammar"],"date":"2026-12-09"},
+{"id":"safrouta","name":"سفروتة","type":"app","sec":"edu","ver":"1.5","desc":"مساعد إنجليزي بالصوت أوفلاين.","pkg":null,"file":"safrouta-1.5.apk","url":null,"state":"saved","aliases":["سفروتة","سفروته","Safrouta"],"date":"2026-12-06"},
+{"id":"english","name":"English","type":"app","sec":"edu","ver":"3.0","desc":"إنجليزي من الصفر لحد C2 (اتلغى).","pkg":null,"file":"English-v3.0.apk","url":null,"state":"lost","aliases":["English","الإنجليزي","english app"],"date":"2026-12-04"},
+{"id":"hagma","name":"هجمة","type":"app","sec":"edu","ver":"1.1","desc":"مواعيد مباريات وملاعب.","pkg":null,"file":"Hagma-v1.1.apk","url":null,"state":"lost","aliases":["هجمة","Hagma","مباريات"],"date":"2026-12-04"},
+{"id":"techno","name":"Techno — نتائج المدرسة","type":"app","sec":"edu","ver":"1.0","desc":"نتائج الطلبة ودرجاتهم بشكل واضح بألوان.","pkg":null,"file":"Techno.apk","url":null,"state":"lost","aliases":["Techno","تكنو","نتائج المدرسة","نتائج"],"date":"2026-12-05"},
+{"id":"sahm","name":"سهم","type":"app","sec":"money","ver":"1.0.1","desc":"فلوس وأقساط وفواتير: نظام مصرفي شخصي أوفلاين.","pkg":null,"file":"Sahm-1.0.1.apk","url":null,"state":"lost","aliases":["سهم","Sahm","أقساط","فلوس"],"date":"2026-12-05"},
+{"id":"mo3adla","name":"معادلة","type":"app","sec":"money","ver":"1.2","desc":"٣٥٥ دالة إكسل و٤٨ معادلة بالعربي.","pkg":null,"file":"mo3adla-1.2.html","url":null,"state":"lost","aliases":["معادلة","Mo3adla","إكسل","Excel"],"date":"2026-12-05"},
+{"id":"eddety","name":"عدّتي","type":"app","sec":"money","ver":"1.0","desc":"أدوات في مكان واحد: سبحة وحاسبة وحاسبة عمر وصور لـ PDF وغيرها.","pkg":null,"file":"Eddety.apk","url":null,"state":"lost","aliases":["عدتي","عدّتي","Eddety","أدوات"],"date":"2026-12-01"},
+{"id":"linksati","name":"لينكاتي","type":"app","sec":"tools","ver":"2.0","desc":"التطبيق اللي إنت فيه: كل التطبيقات والمواقع في مكان واحد، بحث ونسخ.","pkg":"com.mekky.linksati","file":"Linksati-2.0.apk","url":null,"state":"saved","aliases":["لينكاتي","Linksati","اللينكات"],"date":"2026-12-11"},
+{"id":"daftar","name":"دفتر الشغل — ERP","type":"app","sec":"tools","ver":"1.0","desc":"دفتر شغل كامل: مخزون ومبيعات وفواتير وعملاء وتقارير، أوفلاين.","pkg":"com.daftar.erp","file":"دفتر الشغل — نظام ERP.apk","url":null,"state":"saved","aliases":["دفتر الشغل","ERP","daftar","مخزون"],"date":"2026-12-09"},
+{"id":"linktahmil","name":"لينك تحميل","type":"app","sec":"tools","ver":"1.0","desc":"تحميل فيديو من أي لينك.","pkg":"com.mekky.linktahmil","file":"link-tahmil.apk","url":null,"state":"saved","aliases":["لينك تحميل","link tahmil","تحميل فيديو"],"date":"2026-12-11"},
+{"id":"workteam","name":"فريق الشغل","type":"app","sec":"tools","ver":"4","desc":"تكتب طلباتك مرة واحدة والفريق ينفّذ ويراجع ويسلّم.","pkg":null,"file":"work-team-v4.apk","url":null,"state":"saved","aliases":["فريق الشغل","work team","الفريق"],"date":"2026-12-09"},
+{"id":"maktab","name":"المكتب — السيد المدير","type":"app","sec":"tools","ver":"2.0","desc":"مكتب 3D بالموظفين وأوضة ملفات، تكتب الأمر وينفّذ.","pkg":null,"file":"Maktab-almudara-2.0.apk","url":null,"state":"saved","aliases":["المكتب","السيد المدير","Mr Manager","maktab"],"date":"2026-12-06"},
+{"id":"alhafiza","name":"الحافظة","type":"app","sec":"tools","ver":"1.1","desc":"خزنة للصور والفيديو والنصوص بباسورد وبصمة، وتستعيدها للموبايل.","pkg":null,"file":"Alhafiza-1.1.apk","url":null,"state":"saved","aliases":["الحافظة","Alhafiza","خزنة"],"date":"2026-12-08"},
+{"id":"waraqa","name":"ورقة","type":"app","sec":"tools","ver":"1.0","desc":"تصوّر الورقة فيطلّع نصها، تعدّله وتترجمه وتحفظه.","pkg":null,"file":"waraqa-1.0.apk","url":null,"state":"saved","aliases":["ورقة","Waraqa","OCR","قارئ الورق"],"date":"2026-12-07"},
+{"id":"archive","name":"أرشيف مكي","type":"app","sec":"tools","ver":"1.1","desc":"النسخة القديمة من الأرشيف اللي لينكاتي بقت مكانها.","pkg":"com.mekky.archive","file":"MekkyArchive-1.1.apk","url":null,"state":"saved","aliases":["أرشيف مكي","Mekky Archive","الأرشيف"],"date":"2026-12-07"},
+{"id":"commandcenter","name":"Command Center","type":"app","sec":"tools","ver":"1.0","desc":"لوحة متابعة كل الشغل مع إنستنكت.","pkg":null,"file":"CommandCenter.apk","url":null,"state":"lost","aliases":["Command Center","لوحة المتابعة"],"date":"2026-12-04"},
+{"id":"steps","name":"خطواتي","type":"app","sec":"tools","ver":"2.0","desc":"عداد خطوات وحرق وسعرات.","pkg":null,"file":"Steps.apk","url":null,"state":"lost","aliases":["خطواتي","Steps","خطوات"],"date":"2026-12-03"},
+{"id":"mosaed","name":"مساعدي","type":"app","sec":"tools","ver":"1.1","desc":"مساعد صوتي للمكالمات والرسايل والتنبيهات.","pkg":null,"file":"MosaedMekky-v1.1.apk","url":null,"state":"lost","aliases":["مساعدي","Mosaed","مساعد مكي"],"date":"2026-12-04"},
+{"id":"mughayyir","name":"مغيّر الصوت","type":"app","sec":"tools","ver":"1.1","desc":"تسجيل وتغيير الصوت بمؤثرات.","pkg":null,"file":"Mughayyir-Alsawt-v1.1.apk","url":null,"state":"lost","aliases":["مغير الصوت","مغيّر الصوت","voice changer"],"date":"2026-12-06"},
+{"id":"mizan","name":"ميزان — الأسئلة القانونية","type":"site","sec":"sites","ver":null,"desc":"مرجع للقانون المصري: ١٤ قسم، أسئلة وأجوبة مشروحة بمصادرها، امتحانات ومسارات تأهيل.","pkg":null,"file":null,"url":"https://ghawth-app.github.io/mizan/","state":"live","aliases":["ميزان","أسئلة قانونية","القانون المصري","mizan"],"date":"2026-12-11"},
+{"id":"englishcoach","name":"مدرّب الإنجليزي","type":"site","sec":"sites","ver":null,"desc":"تكتب أو تتكلم وهو يصحّح وينطق ويخلّيك تردد وراه.","pkg":null,"file":null,"url":"https://ghawth-app.github.io/english-coach/","state":"live","aliases":["مدرّب الإنجليزي","مدرب الانجليزي","English Coach"],"date":"2026-12-09"},
+{"id":"lawofficeonline","name":"مكتب المحاماة أونلاين","type":"site","sec":"sites","ver":null,"desc":"نفس لعبة المكتب بس أونلاين: حساب وباسورد ومكتبك محفوظ على السيرفر.","pkg":null,"file":null,"url":"https://ghawth-app.github.io/law-office-game/","state":"live","aliases":["مكتب المحاماة اونلاين","law office online"],"date":"2026-12-10"},
+{"id":"farmsite","name":"مزرعة مكي (الموقع)","type":"site","sec":"sites","ver":null,"desc":"لعبة المزرعة تفتح من المتصفح وتكمّل من نفس التقدم.","pkg":null,"file":null,"url":"https://ghawth-app.github.io/farm/","state":"live","aliases":["مزرعة مكي","farm site","المزرعة"],"date":"2026-12-09"},
+{"id":"workteamsite","name":"فريق الشغل (الموقع)","type":"site","sec":"sites","ver":null,"desc":"نفس تطبيق فريق الشغل من المتصفح.","pkg":null,"file":null,"url":"https://ghawth-app.github.io/work-team/","state":"live","aliases":["فريق الشغل موقع","work team site"],"date":"2026-12-09"},
+{"id":"ibdaaoffice","name":"مكتب إبداع — فريق المساعدين","type":"site","sec":"sites","ver":null,"desc":"مكتب فيه فريق مساعدين مقسّم بالشغل.","pkg":null,"file":null,"url":"https://ghawth-app.github.io/ibdaa-office/","state":"live","aliases":["مكتب إبداع","إبداع","Ibdaa"],"date":"2026-12-08"},
+{"id":"ghawthsite","name":"موقع غوث","type":"site","sec":"sites","ver":null,"desc":"صفحة تحميل تطبيق غوث.","pkg":null,"file":null,"url":"https://ghawth-app.github.io/","state":"live","aliases":["موقع غوث","Ghawth site"],"date":"2026-12-04"},
+{"id":"quransite","name":"موقع القرآن والتجويد","type":"site","sec":"sites","ver":null,"desc":"قراء وتسميع وقواعد تجويد.","pkg":null,"file":null,"url":null,"state":"lost","aliases":["موقع القرآن","التجويد","quran site"],"date":"2026-11-28"},
+{"id":"tayyarplan","name":"خطة طيار","type":"site","sec":"sites","ver":null,"desc":"دراسات وملفات مشروع طيار للتوصيل.","pkg":null,"file":null,"url":null,"state":"lost","aliases":["خطة طيار","طيار","Tayyar"],"date":"2026-11-29"},
+{"id":"sedra","name":"سيدرا للعطور","type":"site","sec":"sites","ver":null,"desc":"موقع عطور بصفحة واحدة.","pkg":null,"file":null,"url":null,"state":"lost","aliases":["سيدرا","Sedra","عطور"],"date":"2026-11-30"},
+{"id":"forge","name":"Forge","type":"site","sec":"sites","ver":null,"desc":"فتنس وتغذية وحساب سعرات.","pkg":null,"file":null,"url":null,"state":"lost","aliases":["Forge","فورج","الفتنس"],"date":"2026-11-28"},
+{"id":"healthtracker","name":"متتبع الصحة","type":"site","sec":"sites","ver":null,"desc":"خطوات وسعرات ومياه وتنبيهات.","pkg":null,"file":null,"url":null,"state":"lost","aliases":["متتبع الصحة","الصحة","Health"],"date":"2026-11-29"},
+{"id":"photoshot","name":"Photoshot","type":"site","sec":"sites","ver":null,"desc":"محرر صور أوفلاين بالعربي.","pkg":null,"file":null,"url":null,"state":"lost","aliases":["Photoshot","فوتوشوت","محرر الصور"],"date":"2026-11-29"},
+{"id":"pdfconv","name":"محوّل PDF","type":"site","sec":"sites","ver":null,"desc":"تحويل صور وملفات لـ PDF.","pkg":null,"file":null,"url":null,"state":"lost","aliases":["محول PDF","PDF","converter"],"date":"2026-11-29"},
+{"id":"cv","name":"الـCV والبورتفوليو","type":"site","sec":"sites","ver":null,"desc":"سيرة ذاتية عربي وإنجليزي وبورتفوليو.","pkg":null,"file":null,"url":null,"state":"lost","aliases":["CV","السيرة الذاتية","البورتفوليو"],"date":"2026-12-01"},
+{"id":"aflam","name":"أفلام Aflam","type":"site","sec":"sites","ver":null,"desc":"كتالوج أفلام أكشن ودراما وكوميدي.","pkg":null,"file":null,"url":null,"state":"lost","aliases":["أفلام","Aflam","movies"],"date":"2026-12-04"}
+];
+const SECS = [{"id": "games", "title": "الألعاب", "icon": "🎮"}, {"id": "deen", "title": "ديني", "icon": "🕌"}, {"id": "edu", "title": "تعليمي", "icon": "🎓"}, {"id": "money", "title": "حسابات وفلوس", "icon": "💰"}, {"id": "tools", "title": "أدوات", "icon": "🧰"}, {"id": "sites", "title": "مواقع", "icon": "🌐"}];
+const STATE = {"saved": ["متاح", "ok"], "lost": ["الملف ضاع", "warn"], "cancelled": ["ملغي", "bad"], "live": ["شغال", "ok"]};
+const ICONS = {"games": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2.5\" y=\"7\" width=\"19\" height=\"10\" rx=\"4.5\"/><path d=\"M7 10.5v3M5.5 12h3M15.5 11h.01M17.5 13h.01\"/></svg>", "deen": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5.5A2.5 2.5 0 0 1 6.5 3H20v14H6.5A2.5 2.5 0 0 0 4 19.5z\"/><path d=\"M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5\"/><path d=\"M9 7h7\"/></svg>", "edu": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M2.5 9L12 5l9.5 4L12 13z\"/><path d=\"M6 11v4.2c0 1.6 2.7 2.8 6 2.8s6-1.2 6-2.8V11\"/></svg>", "money": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M12 7.5v9\"/><path d=\"M9.8 10h3.4a1.6 1.6 0 0 1 0 3.2h-2.4a1.6 1.6 0 0 0 0 3.2h3.6\"/></svg>", "tools": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 7h9M17.5 7H20M4 17h2.5M11 17h9\"/><circle cx=\"15\" cy=\"7\" r=\"2.3\"/><circle cx=\"8.5\" cy=\"17\" r=\"2.3\"/></svg>", "sites": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M3.5 12h17\"/><path d=\"M12 3.5c2.4 2.4 2.4 14.6 0 17M12 3.5c-2.4 2.4-2.4 14.6 0 17\"/></svg>"};
+const ARD = '٠١٢٣٤٥٦٧٨٩';
+const ard = n => String(n).split('').map(c => /[0-9]/.test(c) ? ARD[+c] : c).join('');
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function rowHtml(label, value, isUrl){
+  const b = `<button class="btn" data-copy="${esc(value)}">نسخ</button>`;
+  const open = isUrl ? `<button class="btn go" data-open="${esc(value)}">فتح</button>` : '';
+  return `<div class="row"><span class="lab">${label}</span><code>${esc(value)}</code>${open}${b}</div>`;
+}
+function cardHtml(it){
+  const secIcon = ICONS[it.sec] || '';
+  const st = STATE[it.state] || STATE.saved;
+  const meta = [];
+  if (it.ver) meta.push('نسخة ' + it.ver);
+  meta.push(it.type === 'site' ? 'موقع' : 'تطبيق');
+  if (it.date) meta.push(it.date);
+  let rows = '';
+  if (it.url) rows += rowHtml('اللينك', it.url, true);
+  if (it.pkg) rows += rowHtml('الباكدج', it.pkg, false);
+  if (it.file) rows += rowHtml('الملف', it.file, false);
+  return `<article class="card" data-id="${it.id}">
+    <div class="crow">
+      <div class="tile">${secIcon}</div>
+      <div class="ttl"><h3>${esc(it.name)}</h3><div class="meta-line">${esc(meta.join(' · '))}</div></div>
+      <span class="chip ${st[1]}">${st[0]}</span>
+    </div>
+    <p class="desc">${esc(it.desc)}</p>
+    <div class="rows">${rows}</div>
+  </article>`;
+}
+
+function render(){
+  const main = document.getElementById('grid');
+  let html = '';
+  for (const s of SECS){
+    const list = ITEMS.filter(i => i.sec === s.id);
+    if (!list.length) continue;
+    html += `<section class="sec" data-sec="${s.id}">
+      <div class="sechead"><span class="secico">${ICONS[s.id]||''}</span><h2>${esc(s.title)}</h2><span class="n">${ard(list.length)}</span></div>
+      <div class="grid">${list.map(i => cardHtml(i)).join('')}</div>
+    </section>`;
+  }
+  main.innerHTML = html || '<div class="empty">مفيش حاجة هنا</div>';
+  document.getElementById('total').textContent = ard(ITEMS.length) + ' عنصر';
+  document.getElementById('tab-all-n').textContent = ard(ITEMS.length);
+  for (const s of SECS){
+    const el = document.getElementById('tab-' + s.id + '-n');
+    if (el) el.textContent = ard(ITEMS.filter(i => i.sec === s.id).length);
+  }
+}
+
+function apply(){
+  const q = document.getElementById('q').value.trim().toLowerCase();
+  const active = document.querySelector('.tab.on').dataset.sec;
+  let shown = 0;
+  for (const sec of document.querySelectorAll('.sec')){
+    let n = 0;
+    for (const card of sec.querySelectorAll('.card')){
+      const it = ITEMS.find(i => i.id === card.dataset.id);
+      const hay = [it.name, it.desc, it.pkg, it.file, it.url, it.ver, ...(it.aliases||[])].join(' ').toLowerCase();
+      const okSec = active === 'all' || active === it.sec;
+      const okQ = !q || hay.includes(q);
+      const show = okSec && okQ;
+      card.style.display = show ? '' : 'none';
+      if (show) n++;
+    }
+    sec.style.display = n ? '' : 'none';
+    shown += n;
+  }
+  let e = document.getElementById('nores');
+  if (!shown){ if(!e){ e = document.createElement('div'); e.id='nores'; e.className='empty'; e.textContent='مفيش نتيجة للبحث ده'; document.getElementById('grid').appendChild(e);} }
+  else if (e) e.remove();
+}
+
+function toast(msg){
+  const t = document.getElementById('toast');
+  t.textContent = msg; t.classList.add('show');
+  clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), 1600);
+}
+
+document.addEventListener('click', async (ev) => {
+  const tab = ev.target.closest('.tab');
+  if (tab){
+    document.querySelectorAll('.tab').forEach(t => t.classList.toggle('on', t === tab));
+    apply(); window.scrollTo({top:0, behavior:'smooth'}); return;
+  }
+  const cp = ev.target.closest('[data-copy]');
+  if (cp){
+    const v = cp.getAttribute('data-copy');
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) await navigator.clipboard.writeText(v);
+      else { const ta = document.createElement('textarea'); ta.value = v; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); }
+      toast('اتنسخ ✓');
+    } catch(e){ toast('مقدرتش أنسخ'); }
+    return;
+  }
+  const op = ev.target.closest('[data-open]');
+  if (op){
+    const u = op.getAttribute('data-open');
+    let w = null;
+    try { w = window.open(u, '_blank'); } catch(e){}
+    if (!w || w.closed || typeof w.closed === 'undefined') { window.location.href = u; }
+    return;
+  }
+});
+
+document.getElementById('q').addEventListener('input', apply);
+
+const tabs = document.getElementById('tabs');
+tabs.innerHTML = `<button class="tab on" data-sec="all">الكل <b id="tab-all-n"></b></button>` +
+  SECS.map(s => `<button class="tab" data-sec="${s.id}">${ICONS[s.id]||''} ${esc(s.title)} <b id="tab-${s.id}-n"></b></button>`).join('');
+
+render(); apply();
+
+// تحديث تلقائي: على الموقع بيقرا catalog.json جانب الصفحة، وأي عنصر جديد بيظهر لوحده
+async function syncRemote(){
+  const proto = location.protocol;
+  if (proto !== 'http:' && proto !== 'https:') return;
+  try {
+    const r = await fetch('catalog.json?v=' + Date.now(), {cache:'no-store'});
+    if (!r.ok) return;
+    const c = await r.json();
+    const list = Array.isArray(c) ? c : (c.items || []);
+    const have = new Set(ITEMS.map(i => i.id));
+    let added = 0;
+    for (const it of list){ if (it && it.id && !have.has(it.id)){ ITEMS.push(it); added++; } }
+    if (added){ render(); apply(); }
+  } catch(e){}
+}
+syncRemote();
+</script>
+</body>
+</html>
