@@ -1,0 +1,819 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>تحويله — تحويل JPG إلى PNG</title>
+<meta name="description" content="حوّل صور JPG إلى PNG جوه المتصفح من غير رفع ولا تسجيل. كمان تشيل الخلفية وتقطع الصورة، كله على جهازك.">
+<meta name="theme-color" content="#0A2A5E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A2A5E'/%3E%3Cpath d='M14 44l10-13 7 8 5-6 14 11z' fill='%23EAF2FA'/%3E%3Ccircle cx='22' cy='22' r='5' fill='%231E5AA8'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --navy:#0A2A5E;
+    --blue:#1E5AA8;
+    --bg:#EAF2FA;
+    --card:#FFFFFF;
+    --ink:#0A2A5E;
+    --muted:#5B7396;
+    --line:#D8E5F3;
+    --ok:#12805C;
+    --warn:#B4460F;
+    --radius:18px;
+    --shadow:0 6px 22px rgba(10,42,94,.09);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Arabic","Noto Kufi Arabic",Tahoma,Arial,sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 16px 40px}
+
+  /* header */
+  header.top{
+    background:linear-gradient(160deg,#0A2A5E 0%,#123E7E 60%,#1E5AA8 100%);
+    color:#fff;
+    padding:22px 0 26px;
+    border-radius:0 0 26px 26px;
+    box-shadow:0 10px 26px rgba(10,42,94,.18);
+  }
+  .top .wrap{display:flex;align-items:center;gap:14px;padding-bottom:0}
+  .logo{
+    width:54px;height:54px;flex:0 0 auto;border-radius:16px;
+    background:rgba(255,255,255,.12);
+    display:grid;place-items:center;
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);
+  }
+  .logo svg{width:32px;height:32px;display:block}
+  .top h1{margin:0;font-size:1.45rem;letter-spacing:0;font-weight:700}
+  .top p{margin:2px 0 0;font-size:.86rem;color:#CFE0F5}
+
+  /* cards */
+  .card{
+    background:var(--card);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    padding:18px;
+    margin-top:16px;
+  }
+  .hero h2{margin:0 0 6px;font-size:1.12rem}
+  .hero p{margin:0 0 14px;color:var(--muted);font-size:.92rem}
+  .row{display:flex;gap:10px;flex-wrap:wrap}
+
+  /* buttons */
+  button{font-family:inherit;font-size:.95rem;cursor:pointer;border:0;border-radius:14px;padding:12px 18px;transition:transform .06s ease, box-shadow .15s ease, background .15s ease}
+  button:active{transform:scale(.985)}
+  .btn-primary{background:var(--blue);color:#fff;font-weight:700;box-shadow:0 6px 16px rgba(30,90,168,.28)}
+  .btn-primary:hover{background:#1B5198}
+  .btn-navy{background:var(--navy);color:#fff;font-weight:700}
+  .btn-ghost{background:#F1F6FC;color:var(--navy);font-weight:600;border:1px solid var(--line)}
+  .btn-ghost:hover{background:#E7F0FA}
+  .btn-sm{padding:9px 13px;font-size:.85rem;border-radius:12px}
+  .btn-wide{width:100%;justify-content:center}
+  button[disabled]{opacity:.55;cursor:default}
+
+  /* items */
+  .items{display:grid;gap:12px;margin-top:16px}
+  .item{
+    background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+    padding:12px;display:grid;grid-template-columns:84px 1fr;gap:10px 12px;align-items:start;
+  }
+  .item .thumb{grid-row:1;grid-column:1}
+  .item .meta{grid-row:1;grid-column:2}
+  .item .actions{grid-row:2;grid-column:1 / -1;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-start}
+  .thumb{
+    position:relative;width:84px;height:84px;border-radius:14px;overflow:hidden;
+    background:
+      linear-gradient(45deg,#DCE8F5 25%,transparent 25%,transparent 75%,#DCE8F5 75%) 0 0/16px 16px,
+      linear-gradient(45deg,#DCE8F5 25%,#fff 25%,#fff 75%,#DCE8F5 75%) 8px 8px/16px 16px;
+    border:1px solid var(--line);
+  }
+  .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+  .thumb .tag{
+    position:absolute;inset-block-end:4px;inset-inline-start:4px;
+    background:rgba(10,42,94,.86);color:#fff;font-size:.62rem;font-weight:700;
+    padding:1px 6px;border-radius:7px;letter-spacing:.02em;
+  }
+  .meta{min-width:0}
+  .meta h3{
+    margin:0;font-size:.95rem;font-weight:700;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  .meta .sub{margin:2px 0 8px;color:var(--muted);font-size:.8rem}
+  .chips{display:flex;gap:6px;flex-wrap:wrap}
+  .chip{font-size:.72rem;padding:2px 8px;border-radius:999px;background:#EEF5FC;color:var(--blue);font-weight:600;border:1px solid #DDEBF8}
+  .chip.ok{background:#E7F6F0;color:var(--ok);border-color:#CBEBDD}
+  .chip.busy{background:#FFF3E6;color:var(--warn);border-color:#F7DFC6}
+
+  /* steps strip */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+  .step{background:var(--card);border-radius:16px;box-shadow:var(--shadow);padding:12px;text-align:center}
+  .step b{display:block;color:var(--navy);font-size:.86rem;margin-bottom:2px}
+  .step span{color:var(--muted);font-size:.76rem}
+  .step .n{width:26px;height:26px;border-radius:9px;background:#EEF5FC;color:var(--blue);font-weight:700;font-size:.8rem;display:grid;place-items:center;margin:0 auto 6px}
+
+  /* footer */
+  footer{margin-top:22px;text-align:center;color:var(--muted);font-size:.8rem;line-height:1.8}
+  footer b{color:var(--navy)}
+  .privacy{
+    display:flex;gap:8px;align-items:flex-start;background:#F4F9FE;border:1px solid var(--line);
+    border-radius:14px;padding:10px 12px;color:#33517B;font-size:.82rem;margin-top:16px
+  }
+  .privacy svg{flex:0 0 auto;width:18px;height:18px;margin-top:2px}
+
+  /* overlay */
+  .overlay{
+    position:fixed;inset:0;background:rgba(8,24,50,.55);backdrop-filter:blur(3px);
+    display:none;align-items:center;justify-content:center;padding:18px;z-index:40
+  }
+  .overlay.on{display:flex}
+  .modal{background:#fff;border-radius:20px;max-width:420px;width:100%;padding:22px;text-align:center;box-shadow:0 20px 50px rgba(6,20,44,.35)}
+  .modal h3{margin:0 0 6px;font-size:1.05rem}
+  .modal p{margin:0;color:var(--muted);font-size:.88rem}
+  .spinner{width:46px;height:46px;margin:6px auto 14px;border-radius:50%;border:4px solid #DCE8F5;border-top-color:var(--blue);animation:spin .9s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  /* crop editor */
+  .editor{position:fixed;inset:0;background:#08182F;z-index:60;display:none;flex-direction:column}
+  .editor.on{display:flex}
+  .ed-top{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;color:#fff}
+  .ed-top h3{margin:0;font-size:1rem}
+  .ed-top button{background:rgba(255,255,255,.14);color:#fff;padding:8px 14px;font-size:.85rem;border-radius:11px}
+  .ed-stage{flex:1;position:relative;overflow:hidden;touch-action:none;display:grid;place-items:center}
+  .ed-stage canvas{display:block;max-width:100%;max-height:100%}
+  .frame{position:absolute;border:2px solid #fff;box-shadow:0 0 0 9999px rgba(4,14,30,.62);border-radius:6px;pointer-events:none}
+  .frame::before,.frame::after,.frame .c{content:"";position:absolute;width:14px;height:14px;background:#fff;border-radius:3px}
+  .frame::before{inset-block-start:-8px;inset-inline-start:-8px}
+  .frame::after{inset-block-end:-8px;inset-inline-end:-8px}
+  .ed-bottom{padding:14px 16px calc(18px + env(safe-area-inset-bottom));display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .edsize{color:#CFE0F5;font-size:.78rem;background:rgba(255,255,255,.1);padding:4px 10px;border-radius:9px;direction:ltr}
+  .ed-bottom .zoom{display:flex;align-items:center;gap:10px;color:#CFE0F5;font-size:.82rem;flex:1;min-width:180px}
+  .ed-bottom input[type=range]{flex:1;accent-color:#1E5AA8}
+  .ed-bottom .spacer{flex:1}
+  .hint{color:#9FB8D8;font-size:.78rem;padding:0 16px 6px}
+
+  @media (max-width:420px){
+    .item{grid-template-columns:72px 1fr}
+    .thumb{width:72px;height:72px}
+    .top h1{font-size:1.3rem}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="logo">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M10 46l12-16 9 10 6-7 17 13z" fill="#EAF2FA"/>
+        <circle cx="22" cy="19" r="6" fill="#7FB2E8"/>
+      </svg>
+    </div>
+    <div>
+      <h1>تحويله</h1>
+      <p>تحويل JPG إلى PNG · كل حاجة على جهازك</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card hero">
+    <h2>اختار صور JPG وحوّلها PNG</h2>
+    <p>تقدر تختار أكتر من صورة مرة واحدة. التحويل بيحصل جوه المتصفح، مفيش رفع لأي سيرفر ومفيش تسجيل.</p>
+    <div class="row">
+      <button id="pickBtn" class="btn-primary">اختار صور JPG</button>
+      <button id="allBtn" class="btn-navy" hidden>حوّل الكل</button>
+    </div>
+    <input id="fileInput" type="file" accept="image/jpeg,image/jpg,.jpg,.jpeg" multiple hidden>
+  </section>
+
+  <section id="items" class="items" aria-live="polite"></section>
+
+  <section class="steps" id="steps">
+    <div class="step"><div class="n">١</div><b>اختار الصور</b><span>JPG أو JPEG، أكتر من صورة</span></div>
+    <div class="step"><div class="n">٢</div><b>حوّلها</b><span>PNG بجودة كاملة</span></div>
+    <div class="step"><div class="n">٣</div><b>نزّلها</b><span>أو شيل الخلفية واقطع الأول</span></div>
+  </section>
+
+  <div class="privacy">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#1E5AA8" stroke-width="1.8"><path d="M12 3l7 3v6c0 4.2-2.9 7.6-7 9-4.1-1.4-7-4.8-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+    <div>صورك مش بتطلع من جهازك. التحويل وشيل الخلفية بيشتغلوا محليًا — من غير إنترنت بعد أول تحميل للموديل.</div>
+  </div>
+
+  <footer>
+    <b>تحويله</b> — أداة تحويل صور بسيطة<br>
+    بتحفظ الصور في مجلد التحميلات بصيغة PNG
+  </footer>
+</main>
+
+<!-- progress / message overlay -->
+<div class="overlay" id="overlay">
+  <div class="modal">
+    <div class="spinner" id="spin"></div>
+    <h3 id="ovTitle">بنجهّز…</h3>
+    <p id="ovText"></p>
+    <div class="row" style="margin-top:16px;justify-content:center">
+      <button class="btn-ghost btn-sm" id="ovClose" hidden>تمام</button>
+    </div>
+  </div>
+</div>
+
+<!-- crop editor -->
+<div class="editor" id="editor">
+  <div class="ed-top">
+    <button id="edCancel">إلغاء</button>
+    <h3>تحديد منطقة القطع</h3>
+    <button id="edDone" class="btn-primary" style="padding:8px 16px;font-size:.85rem">تم</button>
+  </div>
+  <div class="hint">اسحب الصورة بصباعك أو بالماوس، وكبّر بالزرار أو بعجلة الماوس.</div>
+  <div class="ed-stage" id="edStage">
+    <canvas id="edCanvas"></canvas>
+    <div class="frame" id="edFrame"></div>
+  </div>
+  <div class="ed-bottom">
+    <div class="zoom">
+      <span>تكبير</span>
+      <input type="range" id="edZoom" min="100" max="400" value="100">
+    </div>
+    <span class="edsize" id="edSize">—</span>
+    <button class="btn-ghost btn-sm" id="edReset">إعادة ضبط</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var NATIVE = !!window.NativeBridge;
+  var items = new Map();       // id -> item
+  var order = [];
+
+  /* ---------- helpers ---------- */
+  function $(s){ return document.querySelector(s); }
+  function fmtBytes(n){
+    if (n == null) return "";
+    if (n < 1024) return n + " بايت";
+    if (n < 1024*1024) return (n/1024).toFixed(0) + " كيلوبايت";
+    return (n/1048576).toFixed(1) + " ميجا";
+  }
+  function fmtDims(w,h){ return w && h ? (w + "×" + h) : ""; }
+  function baseName(name){
+    return String(name || "image").replace(/\.[^.]+$/, "");
+  }
+  function pngName(name){
+    return baseName(name).replace(/[\\/:*?"<>|]+/g, "_") + ".png";
+  }
+
+  function showOverlay(title, text, closable){
+    $("#ovTitle").textContent = title;
+    $("#ovText").textContent = text || "";
+    $("#spin").style.display = "block";
+    $("#ovClose").hidden = !closable;
+    $("#overlay").classList.add("on");
+  }
+  function hideOverlay(){ $("#overlay").classList.remove("on"); }
+
+  /* ---------- item rendering ---------- */
+  function addItem(data){
+    var it = {
+      id: data.id,
+      name: data.name || "image.jpg",
+      width: data.width || 0,
+      height: data.height || 0,
+      size: data.size || 0,
+      thumb: data.thumb || data.url || "",
+      preview: data.url || data.thumb || "",
+      hasAlpha: false,
+      cropped: false,
+      saved: false,
+      busy: false,
+      crop: null,
+      file: data.file || null,
+      url: data.url || ""
+    };
+    items.set(it.id, it);
+    order.push(it.id);
+    renderItem(it);
+    $("#allBtn").hidden = false;
+    return it;
+  }
+
+  function renderItem(it){
+    var node = document.getElementById("item-" + it.id);
+    if (!node){
+      node = document.createElement("article");
+      node.className = "item";
+      node.id = "item-" + it.id;
+      $("#items").appendChild(node);
+    }
+    var chips = "";
+    if (it.hasAlpha) chips += '<span class="chip ok">خلفية شفافة</span>';
+    if (it.cropped) chips += '<span class="chip ok">مقطوعة</span>';
+    if (it.saved) chips += '<span class="chip ok">تم الحفظ ✓</span>';
+    if (it.busy) chips += '<span class="chip busy">بيشتغل…</span>';
+    if (!chips) chips = '<span class="chip">جاهزة</span>';
+
+    var shareBtn = NATIVE ? '<button class="btn-ghost btn-sm" data-act="share">مشاركة</button>' : '';
+    var saveLabel = NATIVE ? "حفظ PNG" : "تنزيل PNG";
+
+    var isPng = it.hasAlpha || it.saved;
+    var dimsHtml = (it.width && it.height) ? '<span dir="ltr">' + it.width + '×' + it.height + '</span>' : '';
+    var subHtml = [dimsHtml, it.size ? fmtBytes(it.size) : ''].filter(Boolean).join(' · ');
+    node.innerHTML =
+      '<div class="thumb"><img src="' + it.thumb + '" alt=""><span class="tag">' + (isPng ? "PNG" : "JPG") + '</span></div>' +
+      '<div class="meta">' +
+        '<h3 title="' + it.name + '">' + it.name + '</h3>' +
+        '<p class="sub">' + subHtml + '</p>' +
+        '<div class="chips">' + chips + '</div>' +
+      '</div>' +
+      '<div class="actions">' +
+        '<button class="btn-primary btn-sm" data-act="save">' + saveLabel + '</button>' +
+        '<button class="btn-ghost btn-sm" data-act="bg">شيل الخلفية</button>' +
+        '<button class="btn-ghost btn-sm" data-act="crop">قطع</button>' +
+        shareBtn +
+      '</div>';
+
+    node.querySelectorAll("button[data-act]").forEach(function(b){
+      b.addEventListener("click", function(){ onAction(it.id, b.getAttribute("data-act"), b); });
+    });
+  }
+
+  function setBusy(it, on){
+    it.busy = !!on;
+    renderItem(it);
+  }
+
+  function onAction(id, act, btn){
+    var it = items.get(id);
+    if (!it || it.busy) return;
+    if (act === "save") return doSave(it);
+    if (act === "share") return doShare(it);
+    if (act === "bg") return doRemoveBg(it);
+    if (act === "crop") return openCrop(it);
+  }
+
+  /* ---------- picking ---------- */
+  $("#pickBtn").addEventListener("click", function(){
+    if (NATIVE){ window.NativeBridge.pick(); return; }
+    $("#fileInput").click();
+  });
+
+  $("#fileInput").addEventListener("change", function(e){
+    var files = Array.prototype.slice.call(e.target.files || []);
+    e.target.value = "";
+    files.forEach(function(f){ addWebFile(f); });
+  });
+
+  function addWebFile(file){
+    var id = "i" + Math.random().toString(36).slice(2, 9);
+    var url = URL.createObjectURL(file);
+    var it = addItem({ id:id, name:file.name, width:0, height:0, size:file.size, thumb:url, url:url, file:file });
+    var img = new Image();
+    img.onload = function(){
+      it.width = img.naturalWidth; it.height = img.naturalHeight;
+      renderItem(it);
+    };
+    img.src = url;
+  }
+
+  /* ---------- native events ---------- */
+  window.__nativeEvent = function(json){
+    var ev;
+    try { ev = typeof json === "string" ? JSON.parse(json) : json; } catch(err){ return; }
+    var it = ev.id ? items.get(ev.id) : null;
+    if (ev.type === "item"){
+      addItem(ev);
+    } else if (ev.type === "status"){
+      if (it){ it.busy = true; renderItem(it); if (ev.message) showOverlay("شغال…", ev.message, false); }
+    } else if (ev.type === "done"){
+      if (it){
+        it.busy = false;
+        if (ev.url) it.preview = ev.url;
+        if (ev.thumb) it.thumb = ev.thumb;
+        if (ev.width) it.width = ev.width;
+        if (ev.height) it.height = ev.height;
+        if (typeof ev.hasAlpha === "boolean") it.hasAlpha = ev.hasAlpha;
+        if (typeof ev.cropped === "boolean") it.cropped = ev.cropped;
+        renderItem(it);
+      }
+      hideOverlay();
+    } else if (ev.type === "saved"){
+      if (it){ it.busy = false; it.saved = true; renderItem(it); }
+      showOverlay("تم الحفظ ✓", ev.message || "الصورة اتحفظت في مجلد التحميلات", true);
+      setTimeout(hideOverlay, 2600);
+    } else if (ev.type === "error"){
+      if (it){ it.busy = false; renderItem(it); }
+      showOverlay("حصلت مشكلة", ev.message || "جرّب تاني", true);
+    } else if (ev.type === "batchDone"){
+      hideOverlay();
+    }
+  };
+
+  /* ---------- background removal ---------- */
+  function doRemoveBg(it){
+    if (NATIVE){
+      setBusy(it, true);
+      showOverlay("بشيل الخلفية…", "أول مرة بيحمّل الموديل، بعد كده أسرع.", false);
+      window.NativeBridge.removeBg(it.id);
+      return;
+    }
+    setBusy(it, true);
+    var first = !window.__modelLoaded;
+    showOverlay("بشيل الخلفية…", first ? "بنحمّل موديل الذكاء الاصطناعي أول مرة (حوالي ١٥ ميجا) — بعد كده بيبقى محفوظ." : "بنجهّز الماسك…", false);
+    ensureBitmap(it).then(function(bmp){
+      return runModel(bmp).then(function(mask){
+        it.mask = mask;
+        it.hasAlpha = true;
+        it.bitmap = bmp;
+        it.thumb = thumbFromCanvas(composeCanvas(it, bmp));
+        setBusy(it, false);
+        renderItem(it);
+        hideOverlay();
+      });
+    }).catch(function(err){
+      setBusy(it, false);
+      showOverlay("حصلت مشكلة", (err && err.message) ? err.message : "مش قادر أشغّل الموديل", true);
+      console.error(err);
+    });
+  }
+
+  function thumbFromCanvas(canvas){
+    var max = 420;
+    var s = Math.min(1, max / Math.max(canvas.width, canvas.height));
+    var c = document.createElement("canvas");
+    c.width = Math.max(1, Math.round(canvas.width * s));
+    c.height = Math.max(1, Math.round(canvas.height * s));
+    var ctx = c.getContext("2d");
+    ctx.imageSmoothingQuality = "high";
+    ctx.drawImage(canvas, 0, 0, c.width, c.height);
+    return c.toDataURL("image/png");
+  }
+
+  function ensureBitmap(it){
+    if (it.bitmap) return Promise.resolve(it.bitmap);
+    var src = it.file ? Promise.resolve(it.file) : fetch(it.url).then(function(r){ return r.blob(); });
+    return src.then(function(blob){ return createImageBitmap(blob); }).then(function(bmp){
+      it.bitmap = bmp; return bmp;
+    });
+  }
+
+  var ortPromise = null, sessionPromise = null;
+
+  function loadOrt(){
+    if (window.ort) return Promise.resolve(window.ort);
+    if (ortPromise) return ortPromise;
+    ortPromise = new Promise(function(resolve, reject){
+      var s = document.createElement("script");
+      s.src = "ort.wasm.min.js";
+      s.onload = function(){
+        try {
+          window.ort.env.wasm.wasmPaths = "./";
+          window.ort.env.wasm.numThreads = 1;
+          window.ort.env.logLevel = "error";
+        } catch(e){}
+        resolve(window.ort);
+      };
+      s.onerror = function(){ reject(new Error("مش قادر أحمّل محرك التشغيل")); };
+      document.head.appendChild(s);
+    });
+    return ortPromise;
+  }
+
+  function getSession(){
+    if (sessionPromise) return sessionPromise;
+    sessionPromise = loadOrt().then(function(ort){
+      return ort.InferenceSession.create("models/u2netp.onnx", { executionProviders:["wasm"], graphOptimizationLevel:"all" });
+    }).then(function(sess){
+      window.__modelLoaded = true;
+      return sess;
+    });
+    return sessionPromise;
+  }
+
+  var MASK = 320;
+  function runModel(bmp){
+    return getSession().then(function(sess){
+      var c = document.createElement("canvas");
+      c.width = MASK; c.height = MASK;
+      var ctx = c.getContext("2d", { willReadFrequently:true });
+      ctx.drawImage(bmp, 0, 0, MASK, MASK);
+      var px = ctx.getImageData(0, 0, MASK, MASK).data;
+      var mean = [0.485, 0.456, 0.406], std = [0.229, 0.224, 0.225];
+      var n = MASK * MASK;
+      var input = new Float32Array(3 * n);
+      for (var i = 0, p = 0; i < n; i++, p += 4){
+        input[i]          = (px[p]   / 255 - mean[0]) / std[0];
+        input[n + i]      = (px[p+1] / 255 - mean[1]) / std[1];
+        input[2 * n + i]  = (px[p+2] / 255 - mean[2]) / std[2];
+      }
+      var feeds = {};
+      feeds[sess.inputNames[0]] = new window.ort.Tensor("float32", input, [1, 3, MASK, MASK]);
+      return sess.run(feeds).then(function(out){
+        var raw = out[sess.outputNames[0]].data;
+        var mn = Infinity, mx = -Infinity, k;
+        for (k = 0; k < raw.length; k++){ if (raw[k] < mn) mn = raw[k]; if (raw[k] > mx) mx = raw[k]; }
+        var span = (mx - mn) || 1;
+        var mask = new Uint8ClampedArray(n);
+        for (k = 0; k < n; k++) mask[k] = (raw[k] - mn) / span * 255;
+        return mask;
+      });
+    });
+  }
+
+  /* compose cropped + alpha into a canvas */
+  function composeCanvas(it, bmp){
+    var W = bmp.width, H = bmp.height;
+    var cx = 0, cy = 0, cw = W, ch = H;
+    if (it.crop){
+      cx = Math.round(it.crop.x * W); cy = Math.round(it.crop.y * H);
+      cw = Math.max(1, Math.round(it.crop.w * W)); ch = Math.max(1, Math.round(it.crop.h * H));
+      if (cx + cw > W) cw = W - cx;
+      if (cy + ch > H) ch = H - cy;
+    }
+    var out = document.createElement("canvas");
+    out.width = cw; out.height = ch;
+    var ctx = out.getContext("2d");
+    ctx.drawImage(bmp, cx, cy, cw, ch, 0, 0, cw, ch);
+    if (it.mask){
+      var mc = document.createElement("canvas");
+      mc.width = MASK; mc.height = MASK;
+      var mctx = mc.getContext("2d");
+      var idata = mctx.createImageData(MASK, MASK);
+      for (var i = 0; i < MASK * MASK; i++){
+        var a = it.mask[i];
+        idata.data[i*4] = 255; idata.data[i*4+1] = 255; idata.data[i*4+2] = 255; idata.data[i*4+3] = a;
+      }
+      mctx.putImageData(idata, 0, 0);
+      ctx.globalCompositeOperation = "destination-in";
+      ctx.imageSmoothingEnabled = true;
+      ctx.imageSmoothingQuality = "high";
+      ctx.drawImage(mc, -cx, -cy, W, H);
+      ctx.globalCompositeOperation = "source-over";
+    }
+    return out;
+  }
+
+  /* ---------- save ---------- */
+  function doSave(it){
+    if (NATIVE){
+      setBusy(it, true);
+      window.NativeBridge.save(it.id, 0);
+      return;
+    }
+    setBusy(it, true);
+    ensureBitmap(it).then(function(bmp){
+      var canvas = composeCanvas(it, bmp);
+      return new Promise(function(resolve, reject){
+        canvas.toBlob(function(blob){
+          if (!blob) return reject(new Error("فشل تجهيز PNG"));
+          var a = document.createElement("a");
+          a.href = URL.createObjectURL(blob);
+          a.download = pngName(it.name);
+          document.body.appendChild(a); a.click();
+          setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 4000);
+          it.saved = true;
+          it.width = canvas.width; it.height = canvas.height;
+          it.size = blob.size;
+          it.thumb = thumbFromCanvas(canvas);
+          setBusy(it, false); renderItem(it);
+          resolve();
+        }, "image/png");
+      });
+    }).catch(function(err){
+      setBusy(it, false);
+      showOverlay("حصلت مشكلة", err.message || "مش قادر أحفظ الصورة", true);
+    });
+  }
+
+  function doShare(it){
+    if (!NATIVE) return;
+    setBusy(it, true);
+    window.NativeBridge.save(it.id, 1);
+  }
+
+  $("#allBtn").addEventListener("click", function(){
+    order.forEach(function(id, i){
+      var it = items.get(id);
+      if (!it) return;
+      setTimeout(function(){ doSave(it); }, i * 350);
+    });
+  });
+
+  /* ---------- crop editor ---------- */
+  var ed = { it:null, scale:1, baseScale:1, tx:0, ty:0, iw:0, ih:0, frame:{x:0,y:0,w:0,h:0} };
+
+  function openCrop(it){
+    var start = NATIVE
+      ? new Promise(function(resolve){
+          var prev = window.__pendingPreview;
+          window.__pendingPreview = function(url, w, h){ resolve(url); };
+          window.NativeBridge.preview(it.id);
+        })
+      : ensureBitmap(it).then(function(bmp){
+          var c = document.createElement("canvas");
+          var s = Math.min(1, 1400 / Math.max(bmp.width, bmp.height));
+          c.width = Math.round(bmp.width * s); c.height = Math.round(bmp.height * s);
+          c.getContext("2d").drawImage(bmp, 0, 0, c.width, c.height);
+          return c.toDataURL("image/png");
+        });
+
+    showOverlay("بنجهّز الصورة…", "", false);
+    start.then(function(url){
+      hideOverlay();
+      if (!url){ showOverlay("حصلت مشكلة", "مش قادر أفتح الصورة", true); return; }
+      var img = new Image();
+      img.onload = function(){ startCrop(it, img); };
+      img.src = url;
+    }).catch(function(err){
+      hideOverlay();
+      showOverlay("حصلت مشكلة", err.message || "", true);
+    });
+  }
+
+  function startCrop(it, img){
+    ed.it = it; ed.img = img;
+    ed.iw = img.naturalWidth; ed.ih = img.naturalHeight;
+    $("#editor").classList.add("on");
+    requestAnimationFrame(function(){ layoutCrop(); });
+  }
+
+  function layoutCrop(){
+    var stage = $("#edStage");
+    var rect = stage.getBoundingClientRect();
+    var canvas = $("#edCanvas");
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.round(rect.width * dpr);
+    canvas.height = Math.round(rect.height * dpr);
+    canvas.style.width = rect.width + "px";
+    canvas.style.height = rect.height + "px";
+    var pad = 0.9;
+    var fit = Math.min(rect.width * pad / ed.iw, rect.height * pad / ed.ih);
+    ed.baseScale = fit;
+    ed.scale = fit;
+    ed.tx = 0; ed.ty = 0;
+    // عند التكبير ١٠٠٪ الإطار بيغطي الصورة كلها
+    var f = { x:(rect.width - ed.iw*fit)/2, y:(rect.height - ed.ih*fit)/2, w:ed.iw*fit, h:ed.ih*fit };
+    ed.frame = f;
+    var frameEl = $("#edFrame");
+    frameEl.style.left = f.x + "px"; frameEl.style.top = f.y + "px";
+    frameEl.style.width = f.w + "px"; frameEl.style.height = f.h + "px";
+    $("#edZoom").value = 100;
+    if (ed.it.crop){
+      var c = ed.it.crop;
+      var s = Math.min(f.w / (c.w * ed.iw), f.h / (c.h * ed.ih));
+      ed.scale = s;
+      ed.tx = f.x + f.w/2 - rect.width/2 + (ed.iw*s)/2 - (c.x + c.w/2) * ed.iw * s;
+      ed.ty = f.y + f.h/2 - rect.height/2 + (ed.ih*s)/2 - (c.y + c.h/2) * ed.ih * s;
+      $("#edZoom").value = Math.min(400, Math.max(100, Math.round(100 * s / fit)));
+    }
+    drawCrop();
+  }
+
+  function updateCropLabel(){
+    var f = frameInImage();
+    var el = $("#edSize");
+    if (!el) return;
+    if (!f){ el.textContent = "—"; return; }
+    el.textContent = Math.round(f.w * ed.iw) + "×" + Math.round(f.h * ed.ih);
+  }
+
+  function drawCrop(){
+    var canvas = $("#edCanvas");
+    var ctx = canvas.getContext("2d");
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    ctx.setTransform(1,0,0,1,0,0);
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    ctx.save();
+    ctx.scale(dpr, dpr);
+    var stage = $("#edStage").getBoundingClientRect();
+    var w = ed.iw * ed.scale, h = ed.ih * ed.scale;
+    var x = stage.width/2 - w/2 + ed.tx;
+    var y = stage.height/2 - h/2 + ed.ty;
+    ed.imgRect = { x:x, y:y, w:w, h:h };
+    ctx.drawImage(ed.img, x, y, w, h);
+    ctx.restore();
+    updateCropLabel();
+  }
+
+  function frameInImage(){
+    var stage = $("#edStage").getBoundingClientRect();
+    var f = ed.frame, r = ed.imgRect;
+    var x0 = Math.max(r.x, f.x), y0 = Math.max(r.y, f.y);
+    var x1 = Math.min(r.x + r.w, f.x + f.w), y1 = Math.min(r.y + r.h, f.y + f.h);
+    if (x1 <= x0 || y1 <= y0) return null;
+    return {
+      x: (x0 - r.x) / r.w,
+      y: (y0 - r.y) / r.h,
+      w: (x1 - x0) / r.w,
+      h: (y1 - y0) / r.h
+    };
+  }
+
+  (function cropGestures(){
+    var stage = $("#edStage"), dragging = false, lastX = 0, lastY = 0, pinchDist = 0, pinchScale = 1;
+    function pts(e){ return Array.prototype.slice.call(e.touches || []); }
+
+    stage.addEventListener("pointerdown", function(e){
+      dragging = true; lastX = e.clientX; lastY = e.clientY;
+      stage.setPointerCapture(e.pointerId);
+    });
+    stage.addEventListener("pointermove", function(e){
+      if (!dragging) return;
+      ed.tx += e.clientX - lastX;
+      ed.ty += e.clientY - lastY;
+      lastX = e.clientX; lastY = e.clientY;
+      drawCrop();
+    });
+    stage.addEventListener("pointerup", function(){ dragging = false; });
+    stage.addEventListener("pointercancel", function(){ dragging = false; });
+
+    stage.addEventListener("wheel", function(e){
+      e.preventDefault();
+      var factor = e.deltaY < 0 ? 1.08 : 1/1.08;
+      applyZoom(factor);
+    }, { passive:false });
+
+    stage.addEventListener("touchstart", function(e){
+      if (e.touches.length === 2){
+        dragging = false;
+        pinchDist = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+        pinchScale = ed.scale;
+      }
+    }, { passive:true });
+
+    stage.addEventListener("touchmove", function(e){
+      if (e.touches.length === 2){
+        e.preventDefault();
+        var d = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+        if (pinchDist > 0){
+          var target = pinchScale * (d / pinchDist);
+          applyZoom(target / ed.scale);
+        }
+      }
+    }, { passive:false });
+
+    function applyZoom(factor){
+      var ns = Math.max(ed.baseScale, Math.min(ed.scale * factor, ed.baseScale * 5));
+      var k = ns / ed.scale;
+      ed.tx *= k;
+      ed.ty *= k;
+      ed.scale = ns;
+      $("#edZoom").value = Math.min(400, Math.max(100, Math.round(100 * ed.scale / ed.baseScale)));
+      drawCrop();
+    }
+    window.__applyZoom = applyZoom;
+  })();
+
+  $("#edZoom").addEventListener("input", function(e){
+    var target = ed.baseScale * (parseInt(e.target.value, 10) / 100);
+    if (window.__applyZoom) window.__applyZoom(target / ed.scale);
+  });
+
+  $("#edCancel").addEventListener("click", function(){
+    $("#editor").classList.remove("on");
+    ed.it = null;
+  });
+
+  $("#edReset").addEventListener("click", function(){
+    if (!ed.it) return;
+    ed.it.crop = null;
+    layoutCrop();
+  });
+
+  $("#edDone").addEventListener("click", function(){
+    var it = ed.it;
+    if (!it) return;
+    var f = frameInImage();
+    $("#editor").classList.remove("on");
+    if (!f){ return; }
+    it.crop = f;
+    it.cropped = true;
+    if (NATIVE){
+      setBusy(it, true);
+      window.NativeBridge.crop(it.id, f.x, f.y, f.w, f.h);
+    } else {
+      ensureBitmap(it).then(function(bmp){
+        var canvas = composeCanvas(it, bmp);
+        it.width = canvas.width; it.height = canvas.height;
+        it.thumb = thumbFromCanvas(canvas);
+        renderItem(it);
+      });
+    }
+    ed.it = null;
+  });
+
+  /* ---------- boot ---------- */
+  if (NATIVE){
+    var info = window.NativeBridge.version ? window.NativeBridge.version() : "";
+    document.documentElement.setAttribute("data-app", info || "native");
+  }
+  window.__setPreview = function(url){ if (window.__pendingPreview) { var f = window.__pendingPreview; window.__pendingPreview = null; f(url); } };
+})();
+</script>
+</body>
+</html>
