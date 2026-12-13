@@ -1,0 +1,32 @@
+name: tahweela-fix-names
+on:
+  push:
+    paths:
+      - '.github/workflows/tahweela-fix-names.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rename tahweela files and drop duplicates
+        run: |
+          set -e
+          cd tahweela
+          rm -f 3-index.html 4-ort.wasm.min.js ort-wasm-simd.wasm models/u2netp.onnx
+          if [ -f 5-ort-wasm-simd.wasm ]; then mv -f 5-ort-wasm-simd.wasm ort-wasm-simd.wasm; fi
+          mkdir -p models
+          if [ -f 6-u2netp.onnx ]; then mv -f 6-u2netp.onnx models/u2netp.onnx; fi
+          ls -la . models
+          cd ..
+          git config user.name "ghawth-app"
+          git config user.email "bdalrhmnabwmky82@gmail.com"
+          git add -A tahweela
+          if git diff --cached --quiet; then
+            echo "nothing to do"
+          else
+            git commit -m "Fix tahweela file names and remove duplicates"
+            git push
+          fi
