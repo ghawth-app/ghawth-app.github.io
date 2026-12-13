@@ -6,27 +6,35 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency: tahweela-fix-names
 jobs:
   fix:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Rename tahweela files and drop duplicates
+      - name: Strip numeric prefixes and place the model
         run: |
           set -e
-          cd tahweela
-          rm -f 3-index.html 4-ort.wasm.min.js ort-wasm-simd.wasm models/u2netp.onnx
-          if [ -f 5-ort-wasm-simd.wasm ]; then mv -f 5-ort-wasm-simd.wasm ort-wasm-simd.wasm; fi
-          mkdir -p models
-          if [ -f 6-u2netp.onnx ]; then mv -f 6-u2netp.onnx models/u2netp.onnx; fi
-          ls -la . models
-          cd ..
           git config user.name "ghawth-app"
           git config user.email "bdalrhmnabwmky82@gmail.com"
+          shopt -s nullglob
+          mkdir -p tahweela/models
+          for f in tahweela/[0-9]*-*; do
+            [ -f "$f" ] || continue
+            base=$(basename "$f")
+            clean=$(printf '%s' "$base" | sed -E 's/^[0-9]+-//')
+            case "$clean" in
+              *.onnx) dest="tahweela/models/$clean" ;;
+              *) dest="tahweela/$clean" ;;
+            esac
+            echo "moving $f -> $dest"
+            git mv -f "$f" "$dest"
+          done
           git add -A tahweela
+          ls -la tahweela tahweela/models
           if git diff --cached --quiet; then
             echo "nothing to do"
           else
-            git commit -m "Fix tahweela file names and remove duplicates"
+            git commit -m "Normalize tahweela file names"
             git push
           fi
