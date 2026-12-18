@@ -78,6 +78,16 @@
   .card small{font-size:12.5px;color:var(--soft);font-weight:300}
   .empty-note{margin-top:18px;font-size:12.5px;color:var(--soft);font-weight:300}
 
+  .about{display:grid;grid-template-columns:1.55fr 1fr;gap:36px;align-items:start}
+  .about-main .roles{font-size:13px;color:var(--sky);font-weight:500;margin-bottom:16px}
+  .about-main p{color:var(--muted);font-size:14.5px;font-weight:300;line-height:2.1}
+  .facts{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px 18px;display:grid;gap:12px}
+  .fact{display:flex;justify-content:space-between;align-items:baseline;gap:14px;font-size:12.8px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+  .fact:last-child{border-bottom:0;padding-bottom:0}
+  .fact span{color:var(--soft);flex:0 0 auto}
+  .fact b{color:var(--txt);font-weight:500;text-align:end}
+  @media(max-width:760px){.about{grid-template-columns:1fr;gap:26px}}
+
   footer{border-top:1px solid var(--line);padding:22px 0;color:var(--soft);font-size:12.5px}
   .frow{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 </style>
@@ -89,6 +99,7 @@
       <div class="logo"><span class="mark">A</span><span data-ar="البورتفوليو" data-en="The Portfolio">البورتفوليو</span></div>
       <nav>
         <a href="#" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+        <a href="#about" data-ar="نبذة" data-en="About">نبذة</a>
         <a href="#work" data-ar="الأعمال" data-en="Work">الأعمال</a>
         <a href="#" data-ar="تواصل" data-en="Contact">تواصل</a>
       </nav>
@@ -108,6 +119,22 @@
     </div>
   </section>
 
+
+  <section class="sec" id="about" style="border-bottom:1px solid var(--line)">
+    <div class="sec-head"><h2 data-ar="نبذة" data-en="About">نبذة</h2><span data-ar="من أنا" data-en="Who I am">من أنا</span></div>
+    <div class="about">
+      <div class="about-main">
+        <div class="roles" data-ar="أخصائي إداري · موظف خدمة عملاء · مدخل بيانات · مصمم جرافيك" data-en="Administrative specialist · Customer service · Data entry · Graphic designer">أخصائي إداري · موظف خدمة عملاء · مدخل بيانات · مصمم جرافيك</div>
+        <p data-ar="خريج كلية الحقوق لعام 2025، أمتلك خبرة عملية متنوعة في الأعمال الإدارية والتنسيق وخدمة العملاء والتصميم الجرافيكي وإدخال البيانات، اكتسبتها من خلال العمل التطوعي والمهني منذ عام 2021. أتميز بمهارات التواصل والتنظيم، والدقة في أداء المهام، وإدارة الأولويات، وحل المشكلات، والعمل بكفاءة ضمن فريق." data-en="Law graduate (2025) with varied hands-on experience in administrative work, coordination, customer service, graphic design and data entry, gained through volunteer and professional work since 2021. Strong at communication and organization, accurate in carrying out tasks, managing priorities, solving problems and working effectively within a team.">خريج كلية الحقوق لعام 2025، أمتلك خبرة عملية متنوعة في الأعمال الإدارية والتنسيق وخدمة العملاء والتصميم الجرافيكي وإدخال البيانات، اكتسبتها من خلال العمل التطوعي والمهني منذ عام 2021. أتميز بمهارات التواصل والتنظيم، والدقة في أداء المهام، وإدارة الأولويات، وحل المشكلات، والعمل بكفاءة ضمن فريق.</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><span data-ar="المؤهل" data-en="Degree">المؤهل</span><b data-ar="ليسانس الحقوق — جامعة أسيوط ٢٠٢٥" data-en="Law degree (LL.B) — Assiut University, 2025">ليسانس الحقوق — جامعة أسيوط ٢٠٢٥</b></div>
+        <div class="fact"><span data-ar="التقدير" data-en="Grade">التقدير</span><b data-ar="جيد" data-en="Good">جيد</b></div>
+        <div class="fact"><span data-ar="السن" data-en="Age">السن</span><b data-ar="٢٤ سنة" data-en="24 years">٢٤ سنة</b></div>
+        <div class="fact"><span data-ar="الإقامة" data-en="Based in">الإقامة</span><b data-ar="أسيوط، مصر" data-en="Assiut, Egypt">أسيوط، مصر</b></div>
+      </div>
+    </div>
+  </section>
 
   <section class="sec" id="work">
     <div class="sec-head"><h2 data-ar="الأعمال" data-en="Work">الأعمال</h2><span data-ar="٦ مشاريع" data-en="6 projects">٦ مشاريع</span></div>
