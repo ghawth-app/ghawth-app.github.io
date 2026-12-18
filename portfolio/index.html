@@ -4,7 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="data:image/svg+xml;utf8,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230A0F16%27/%3E%3Crect x=%274%27 y=%274%27 width=%2756%27 height=%2756%27 rx=%2711%27 fill=%27none%27 stroke=%27%2338BDF8%27 stroke-width=%272%27 opacity=%27.55%27/%3E%3Ctext x=%2732%27 y=%2745%27 text-anchor=%27middle%27 font-family=%27Georgia,serif%27 font-size=%2734%27 font-weight=%27700%27 fill=%27%2338BDF8%27%3EA%3C/text%3E%3C/svg%3E">
-<title>البورتفوليو</title>
+  <meta name="description" content="عبد الرحمن أحمد مكي — أخصائي إداري ومدخل بيانات ومصمم جرافيك. ست تطبيقات من تصميمي وبرمجتي.">
+  <meta property="og:title" content="عبد الرحمن أحمد مكي — البورتفوليو">
+  <meta property="og:description" content="ست تطبيقات من تصميمي وبرمجتي: غوث، كونفرت ستوديو، سهم، دويتشه، جينيوس، ميزان.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0a0d12">
+  <title>البورتفوليو</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -85,10 +90,11 @@
   .about-main .roles{font-size:13px;color:var(--sky);font-weight:500;margin-bottom:16px}
   .about-main p{color:var(--muted);font-size:14.5px;font-weight:300;line-height:2.1;max-width:760px}
   .plain{list-style:none;margin-top:24px;display:grid;gap:9px}
-  .plain li{font-size:13.5px;color:var(--txt);display:flex;gap:12px;align-items:baseline}
+  .plain li{font-size:13.5px;color:var(--txt);display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+  @media(max-width:560px){.plain li{flex-direction:column;gap:2px}.plain li>span{min-width:0}}
   .plain li>span{color:var(--soft);min-width:70px;flex:0 0 auto}
   .plain li b{font-weight:500;color:var(--txt)}
-  .plain li a{color:var(--sky);text-decoration:none}
+  .plain li a{color:var(--sky);text-decoration:none;overflow-wrap:anywhere;word-break:break-word}
   .plain li a:hover{text-decoration:underline}
 
   .js .reveal{opacity:0;transform:translateY(14px) scale(.985);
